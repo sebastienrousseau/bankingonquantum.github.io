@@ -1,8 +1,11 @@
-import os
+import datetime
 import glob
-import re
+import html
 import json
+import os
+import re
 import shutil
+import subprocess
 
 OUTPUT_DIR = "public"
 DOCS_DIR = "docs"
@@ -54,7 +57,6 @@ NOT_FOUND_DIR = "404"
 # Date every page carries in its front matter; the sitemap uses it as lastmod
 # and the feeds as the publication date the generator leaves empty.
 SITE_DATE = "2026-09-01"
-SITE_DATE_RFC822 = "Tue, 01 Sep 2026 00:00:00 GMT"
 # Pages kept out of search: the 404 page, the form thank-you page and the
 # old URLs that Cloudflare 301-redirects (platform, solutions, pricing).
 NOINDEX_DIRS = (NOT_FOUND_DIR, "thanks", "platform", "solutions", "pricing")
@@ -81,7 +83,120 @@ PAGE_URL_TAGS = re.compile(
     r'<link rel="(?:canonical|alternate)" href="[^"]*"(?: hreflang="[^"]*")? ?/?>'
     r'|<meta property="og:url" content="[^"]*">'
 )
+POSTS_DIR = "_posts"
+LAYOUTS_DIR = "_layouts"
+SITE_NAME_SUFFIX = " | Banking On Quantum"
+# Long-form pages that Ahrefs and Google read as articles.
+ARTICLE_DIRS = ("made-with-ssg", "fintech", "scorecard", "banks/secure", "banks/comply", "banks/compute")
+FAQ_DIR = "faqs"
+PUBLISHER = {"@type": "Organization", "@id": BASE_URL + "/#organization", "name": "Banking On Quantum", "url": BASE_URL + "/"}
+FRONT_MATTER_LINE = re.compile(r'^(\w+): "(.*)"$', re.MULTILINE)
+LD_JSON = re.compile(r'(<script type="application/ld\+json">)(.*?)(</script>)', re.DOTALL)
+FAQ_ITEM = re.compile(r'<span class="apple-faq-question">(.*?)</span>.*?<div class="apple-faq-body">(.*?)</div>\s*</details>', re.DOTALL)
+OG_IMAGE = re.compile(r'<meta property="og:image" content="([^"]+)">')
+HTML_TAG = re.compile(r"<[^>]+>")
+# Front matter and dates of each page, keyed by its directory ("" is the homepage).
+PAGES = {}
 INDEX_HREF = re.compile(r'href="((?:' + re.escape(BASE_URL) + r')?/(?:[^"#?]*/)?)index\.html')
+
+
+def _last_changed(paths):
+    """Date the paths last changed: today if uncommitted, else their last commit."""
+    def git(*args):
+        result = subprocess.run(["git", *args, "--", *paths], capture_output=True, text=True, check=False)
+        return result.stdout.strip()
+    if git("status", "--porcelain"):
+        return datetime.date.today().isoformat()
+    return git("log", "-1", "--format=%as") or SITE_DATE
+
+
+def load_pages():
+    """Read each page's front matter; date it from the source and its layout."""
+    for root, _dirs, files in os.walk(POSTS_DIR):
+        for name in (f for f in files if f.endswith(".md")):
+            source = os.path.join(root, name)
+            rel = os.path.relpath(source, POSTS_DIR)[:-3].replace(os.sep, "/")
+            with open(source, "r", encoding="utf-8") as f:
+                page = dict(FRONT_MATTER_LINE.findall(f.read().split("\n---", 1)[0]))
+            layout = os.path.join(LAYOUTS_DIR, page.get("layout", "page") + ".html")
+            page["dir"] = "" if rel == "index" else rel
+            page["published"] = page.get("date", SITE_DATE)
+            page["modified"] = max(page["published"], _last_changed([source, layout]))
+            PAGES[page["dir"]] = page
+
+
+def _page_for_url(url):
+    path = url[len(BASE_URL):].strip("/") if url.startswith(BASE_URL) else None
+    return PAGES.get(path, {}) if path is not None else {}
+
+
+def _latest_date():
+    return max((p["modified"] for p in PAGES.values()), default=SITE_DATE)
+
+
+def _plain_text(fragment):
+    return " ".join(html.unescape(HTML_TAG.sub(" ", fragment)).split())
+
+
+def _fix_breadcrumbs(node):
+    """Point breadcrumb items at canonical URLs and name them by page title."""
+    for item in node.get("itemListElement", []):
+        link = item.get("item", "")
+        if link.startswith(BASE_URL) and not link.endswith("/"):
+            item["item"] = link = link + "/"
+        title = _page_for_url(link).get("title")
+        if title and link != BASE_URL + "/":
+            item["name"] = title.removesuffix(SITE_NAME_SUFFIX)
+
+
+def _type_page_node(node, page, url, content):
+    """Make long-form pages Articles and the FAQ page an FAQPage."""
+    if page["dir"] in ARTICLE_DIRS:
+        node["@type"] = "Article"
+        node["headline"] = node.get("name", page.get("title", "")).removesuffix(SITE_NAME_SUFFIX)[:110]
+        node["mainEntityOfPage"] = url
+        image = OG_IMAGE.search(content)
+        if image:
+            node["image"] = image.group(1)
+    elif page["dir"] == FAQ_DIR:
+        node["@type"] = "FAQPage"
+        node["mainEntity"] = [
+            {"@type": "Question", "name": _plain_text(q), "acceptedAnswer": {"@type": "Answer", "text": _plain_text(a)}}
+            for q, a in FAQ_ITEM.findall(content)
+        ]
+
+
+def _fix_ld_node(node, page, url, content, in_graph):
+    if node.get("@type") == "BreadcrumbList":
+        _fix_breadcrumbs(node)
+    if node.get("@type") not in ("WebPage", "Article"):
+        return
+    node["datePublished"], node["dateModified"] = page["published"], page["modified"]
+    if in_graph:
+        return
+    # The generator writes the /index.html URL and the title run into the description.
+    node["url"] = url
+    node["description"] = page.get("description", node.get("description", ""))
+    node["publisher"] = PUBLISHER
+    _type_page_node(node, page, url, content)
+
+
+def fix_structured_data(content, directory):
+    """Rewrite a page's JSON-LD with its canonical URL, dates and type."""
+    page = PAGES.get(directory)
+    canonical = CANONICAL.search(content)
+    if page is None or canonical is None:
+        return content
+
+    def rewrite(match):
+        data = json.loads(match.group(2))
+        in_graph = "@graph" in data
+        for node in data["@graph"] if in_graph else [data]:
+            _fix_ld_node(node, page, canonical.group(1), content, in_graph)
+        text = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+        return match.group(1) + text + match.group(3)
+
+    return LD_JSON.sub(rewrite, content)
 
 
 def write_each(name, text, dirs=(OUTPUT_DIR, DOCS_DIR)):
@@ -113,9 +228,10 @@ def write_sitemap():
             rel_path = os.path.relpath(os.path.join(root, f), OUTPUT_DIR)
             if f == "index.html" and rel_path.split(os.sep)[0] not in NOINDEX_DIRS:
                 pages.add(page_url(rel_path))
-    entry = "  <url>\n    <loc>{}</loc>\n    <lastmod>" + SITE_DATE + "</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>\n"
+    entry = "  <url>\n    <loc>{}</loc>\n    <lastmod>{}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>\n"
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    xml += "".join(entry.format(p) for p in sorted(pages)) + "</urlset>\n"
+    xml += "".join(entry.format(p, _page_for_url(p).get("modified", SITE_DATE)) for p in sorted(pages))
+    xml += "</urlset>\n"
     write_each("sitemap.xml", xml)
     return len(pages)
 
@@ -168,12 +284,15 @@ def fix_page_urls(content):
     return content
 
 
-def fix_html(html_file):
+def fix_html(html_file, base_path):
     with open(html_file, "r", encoding="utf-8") as f:
         content = f.read()
     content = unwrap_code_blocks(replace_dev_hosts(content))
     content = re.sub(r' \| Banking On Quantum</h1>', '</h1>', content)
     content = fix_page_urls(content)
+    rel_path = os.path.relpath(html_file, base_path)
+    if os.path.basename(rel_path) == "index.html":
+        content = fix_structured_data(content, os.path.dirname(rel_path).replace(os.sep, "/"))
     with open(html_file, "w", encoding="utf-8") as f:
         f.write(content)
 
@@ -211,27 +330,41 @@ def _is_noindex(url):
     return path.split("/")[0] in NOINDEX_DIRS if path else False
 
 
+def _rfc822(day):
+    return datetime.date.fromisoformat(day).strftime("%a, %d %b %Y 00:00:00 GMT")
+
+
+def _date_feed_item(text, page):
+    """Fill a feed item's empty dates from its page; fall back to SITE_DATE."""
+    published = page.get("published", SITE_DATE)
+    modified = page.get("modified", published)
+    text = text.replace("<pubDate></pubDate>", f"<pubDate>{_rfc822(published)}</pubDate>")
+    text = text.replace("<updated></updated>", f"<updated>{modified}T00:00:00Z</updated>")
+    return text.replace("<published></published>", f"<published>{published}T00:00:00Z</published>")
+
+
 def _prune_xml_feed(text, item_tag, link_re):
     """Drop feed items for NOINDEX_DIRS pages and fill the empty dates."""
     def keep(match):
         link = re.search(link_re, match.group(0))
-        return "" if link and _is_noindex(link.group(1)) else match.group(0)
+        if link and _is_noindex(link.group(1)):
+            return ""
+        return _date_feed_item(match.group(0), _page_for_url(link.group(1)) if link else {})
     text = re.sub(rf"\s*<{item_tag}>.*?</{item_tag}>", keep, text, flags=re.DOTALL)
     # The generator leaves a bare "&" in titles, which no XML parser accepts.
     text = BARE_AMPERSAND.sub("&amp;", text)
-    text = text.replace("<pubDate></pubDate>", f"<pubDate>{SITE_DATE_RFC822}</pubDate>")
-    for tag in ("updated", "published"):
-        text = text.replace(f"<{tag}></{tag}>", f"<{tag}>{SITE_DATE}T00:00:00Z</{tag}>")
-    return text
+    return _date_feed_item(text, {"published": _latest_date(), "modified": _latest_date()})
 
 
 def _prune_json_feed(text):
     feed = json.loads(text)
     feed["items"] = [i for i in feed.get("items", []) if not _is_noindex(i.get("url", ""))]
     for item in feed["items"]:
-        for key in ("date_published", "date_modified"):
+        page = _page_for_url(item.get("url", ""))
+        dates = {"date_published": page.get("published", SITE_DATE), "date_modified": page.get("modified", SITE_DATE)}
+        for key, day in dates.items():
             if not item.get(key):
-                item[key] = f"{SITE_DATE}T00:00:00Z"
+                item[key] = f"{day}T00:00:00Z"
     return json.dumps(feed, indent=2, ensure_ascii=False) + "\n"
 
 
@@ -274,7 +407,7 @@ def fix_output(base_path):
     if not os.path.exists(base_path):
         return
     for html_file in glob.glob(f"{base_path}/**/*.html", recursive=True):
-        fix_html(html_file)
+        fix_html(html_file, base_path)
     fix_feeds(base_path)
     mark_noindex(base_path)
     prune_feeds(base_path)
@@ -286,6 +419,7 @@ def post_build():
     if os.path.exists("favicon.ico"):
         shutil.copy("favicon.ico", os.path.join(OUTPUT_DIR, "favicon.ico"))
         shutil.copy("favicon.ico", os.path.join(DOCS_DIR, "favicon.ico"))
+    load_pages()
     write_clock()
     count = write_sitemap()
     write_llms_txt()

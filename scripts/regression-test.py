@@ -168,12 +168,80 @@ def run_regression_test(repo_path, cdn_manifest_path=None):
     return errors, warnings
 
 
+LD_JSON_RE = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.DOTALL)
+ARTICLE_PAGES = ("made-with-ssg", "fintech", "scorecard", "banks/secure", "banks/comply", "banks/compute")
+SITEMAP_LASTMOD_RE = re.compile(r"<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>")
+
+
+def _ld_nodes(content):
+    nodes = []
+    for block in LD_JSON_RE.findall(content):
+        data = json.loads(block)
+        nodes += data.get("@graph", [data])
+    return nodes
+
+
+def _expected_type(rel_dir):
+    if rel_dir in ARTICLE_PAGES:
+        return "Article"
+    return "FAQPage" if rel_dir == "faqs" else None
+
+
+def _check_page_node(label, rel_dir, page, content):
+    """The page node carries both dates, the canonical URL and the right type."""
+    errors = [f"{label}: structured data missing {key}" for key in ("datePublished", "dateModified")
+              if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(page.get(key, "")))]
+    if str(page.get("url", "")).endswith("index.html"):
+        errors.append(f"{label}: structured data url is not canonical: {page['url']}")
+    expected = _expected_type(rel_dir)
+    if expected and page.get("@type") != expected:
+        errors.append(f"{label}: structured data is {page.get('@type')}, expected {expected}")
+    if expected == "FAQPage" and len(page.get("mainEntity", [])) != content.count('class="apple-faq-item"'):
+        errors.append(f"{label}: FAQPage does not list every question on the page")
+    return errors
+
+
+def _check_page_schema(rel_dir, content):
+    """Each indexable page names its canonical URL, its dates and the right type."""
+    label = rel_dir or "/"
+    nodes = _ld_nodes(content)
+    page = next((n for n in nodes if n.get("@type") in ("WebPage", "Article", "FAQPage")), None)
+    if page is None:
+        return [f"{label}: no WebPage, Article or FAQPage structured data"]
+    errors = _check_page_node(label, rel_dir, page, content)
+    items = [i for n in nodes for i in n.get("itemListElement", [])]
+    errors += [f"{label}: breadcrumb item is not canonical: {i.get('item')}"
+               for i in items if not str(i.get("item", "")).endswith("/")]
+    if 'hreflang="x-default"' not in content:
+        errors.append(f"{label}: missing x-default hreflang")
+    return errors
+
+
+def check_seo(docs_dir):
+    """Structured data, hreflang and sitemap dates the external audits read."""
+    errors = []
+    with open(os.path.join(docs_dir, "sitemap.xml"), encoding="utf-8") as fp:
+        sitemap = dict(SITEMAP_LASTMOD_RE.findall(fp.read()))
+    for url in sitemap:
+        rel_dir = url.split("://", 1)[1].split("/", 1)[1].strip("/")
+        with open(os.path.join(docs_dir, rel_dir, "index.html"), encoding="utf-8") as fp:
+            content = fp.read()
+        errors += _check_page_schema(rel_dir, content)
+        page = next((n for n in _ld_nodes(content) if "dateModified" in n), {})
+        if page and page["dateModified"] != sitemap[url]:
+            errors.append(f"{rel_dir or '/'}: sitemap lastmod {sitemap[url]} != dateModified {page['dateModified']}")
+    return errors
+
+
 if __name__ == "__main__":
     target_dir = sys.argv[1] if len(sys.argv) > 1 else os.getcwd()
     cdn_manifest = "/Users/seb/Code/Public/JavaScript/cloudcdn.pro/manifest.json"
     
     print(f"Running Automated Regression Test on: {target_dir}")
     errs, warns = run_regression_test(target_dir, cdn_manifest_path=cdn_manifest)
+    seo_dir = os.path.join(target_dir, "docs")
+    if os.path.isfile(os.path.join(seo_dir, "sitemap.xml")):
+        errs += check_seo(seo_dir)
     
     if warns:
         print(f"\n[⚠️ WARNINGS ({len(warns)})]:")
