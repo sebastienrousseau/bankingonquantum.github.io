@@ -14,7 +14,7 @@ banner: "https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp"
 banner_alt: "Banking On Quantum — Dilution Refrigerator and Quantum Computing Infrastructure"
 ---
 
-# About Sebastien Rousseau
+## About Sebastien Rousseau
 
 <div class="author-pedigree-strip my-4">
 <div class="author-avatar-wrap">

@@ -1,7 +1,7 @@
 ---
 name: "Banking On Quantum"
 short_name: "bankingonquantum"
-title: "Banks & Payment Infrastructures: The Quantum Architecture Blueprint"
+title: "Banks & Payments: Quantum-Safe Architecture Blueprint"
 description: "End-to-end PQC migration blueprint for core banking ledgers, SWIFT MT/MX rails, hybrid TLS tunnels, and hardware security modules."
 keywords: "quantum banking infrastructure, SWIFT PQC, core banking cryptography, hybrid TLS 1.3, bank HSM migration"
 author: "Sebastien Rousseau"
@@ -14,7 +14,7 @@ banner: "https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp"
 banner_alt: "Banking On Quantum — Quantum Computing Infrastructure and Dilution Refrigerator"
 ---
 
-# Banks & Financial Market Infrastructures
+## Banks & Financial Market Infrastructures
 
 Global banking systems operate on multi-tiered cryptographic layers that have remained largely unchanged for twenty-five years. While consumer-facing web apps can update TLS certificates in hours, core banking ledgers, real-time gross settlement (RTGS) networks, and SWIFT gateways face multi-year migration lifecycles.
 

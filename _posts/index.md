@@ -1,7 +1,7 @@
 ---
 name: "Banking On Quantum"
 short_name: "bankingonquantum"
-title: "Post-Quantum Cryptography for Banks & Payments"
+title: "Post-Quantum Cryptography for Banks"
 description: "Independent research, a board-ready readiness index, and open-source cryptography for banks and payment networks preparing for the post-quantum era."
 keywords: "quantum banking, post-quantum cryptography, PQC banking, quantum risk index, CBOM, NIST FIPS 203, financial cryptography, HKMA quantum index"
 author: "Sebastien Rousseau"
@@ -61,7 +61,7 @@ banner_alt: "Banking On Quantum — Dilution Refrigerator and Quantum Computing 
 <div class="clock-card">
 <div class="clock-num">2030 / 2032</div>
 <div class="clock-label">G7 Cyber Expert Group Window</div>
-<div class="clock-sub">Target migration window for systemic financial institutions published in 13 Jan 2026 Roadmap.<sup><a href="#fn5">[5]</a></sup></div>
+<div class="clock-sub">Target migration window for systemic financial institutions published in 12 Jan 2026 Roadmap.<sup><a href="#fn5">[5]</a></sup></div>
 </div>
 </div>
 
@@ -171,7 +171,7 @@ banner_alt: "Banking On Quantum — Dilution Refrigerator and Quantum Computing 
 <div class="bento-card bento-col-6">
 <div class="bento-tag">Supervisory Nuance</div>
 <h3 class="bento-title">The Real Regulatory Map (No Sensationalism)</h3>
-<p class="bento-desc">No US or European financial supervisors (EBA/ESAs) have issued a binding PQC private-sector penalty mandate yet. However, <strong>DORA Article 9 and its RTS on ICT risk management</strong> (crypto-agility), the <strong>EU Cyber Resilience Act</strong>, and the <strong>G7 CEG Roadmap (13 Jan 2026)</strong> set supervisory expectations for inventory readiness.</p>
+<p class="bento-desc">No US or European financial supervisors (EBA/ESAs) have issued a binding PQC private-sector penalty mandate yet. However, <strong>DORA Article 9 and its RTS on ICT risk management</strong> (crypto-agility), the <strong>EU Cyber Resilience Act</strong>, and the <strong>G7 CEG Roadmap (12 Jan 2026)</strong> set supervisory expectations for inventory readiness.</p>
 <a href="/banks/comply/index.html" class="btn-secondary-quantum">View Global Matrix by Jurisdiction →</a>
 </div>
 <div class="bento-card bento-col-6">
@@ -415,7 +415,7 @@ banner_alt: "Banking On Quantum — Dilution Refrigerator and Quantum Computing 
 <span class="apple-faq-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
 </summary>
 <div class="apple-faq-body">
-<p>No. Neither the US SEC/Fed nor European financial supervisors (EBA/ESAs) have issued a binding private-sector PQC penalty mandate yet. However, <strong>DORA Article 9 and its RTS on ICT risk management</strong> enforces cryptographic agility in Europe, the <strong>Bank of Israel</strong> requires transition roadmaps, and the <strong>G7 Cyber Expert Group (13 Jan 2026)</strong> established coordinated transition expectations. Claims of active fines are vendor marketing overreach.</p>
+<p>No. Neither the US SEC/Fed nor European financial supervisors (EBA/ESAs) have issued a binding private-sector PQC penalty mandate yet. However, <strong>DORA Article 9 and its RTS on ICT risk management</strong> enforces cryptographic agility in Europe, the <strong>Bank of Israel</strong> requires transition roadmaps, and the <strong>G7 Cyber Expert Group (12 Jan 2026)</strong> established coordinated transition expectations. Claims of active fines are vendor marketing overreach.</p>
 </div>
 </details>
 
@@ -487,10 +487,10 @@ banner_alt: "Banking On Quantum — Dilution Refrigerator and Quantum Computing 
 <section class="border-top pt-4 mt-5 text-muted small" aria-label="Primary Source Citations and Footnotes">
 <h3 class="h6 text-uppercase fw-bold text-muted mb-2">Primary Source Citations & Footnotes</h3>
 <ol class="ps-3 mb-0">
-<li id="fn1">NIST Cryptographic Module Validation Program (CMVP), <a href="https://csrc.nist.gov/projects/cryptographic-module-validation-program/fips-140-2-transition" target="_blank" rel="noopener noreferrer">FIPS 140-2 Transition Notice</a> (Moving all remaining FIPS 140-2 modules to Historical List on 21 September 2026).</li>
+<li id="fn1">NIST Cryptographic Module Validation Program (CMVP), <a href="https://csrc.nist.gov/projects/fips-140-3-transition-effort" target="_blank" rel="noopener noreferrer">FIPS 140-3 Transition Effort</a> (Moving all remaining FIPS 140-2 modules to Historical List on 21 September 2026).</li>
 <li id="fn2">European Commission, <a href="https://digital-strategy.ec.europa.eu/en/library/commission-recommendation-post-quantum-cryptography" target="_blank" rel="noopener noreferrer">Recommendation on Post-Quantum Cryptography</a> (Member-state national transition roadmaps by end-2026).</li>
-<li id="fn3">UK National Cyber Security Centre (NCSC), <a href="https://www.ncsc.gov.uk/whitepaper/next-generation-cryptography-quantum-readiness" target="_blank" rel="noopener noreferrer">Next Generation Cryptography: Quantum Readiness</a> (Discovery milestone: 2028; high-priority milestone: 2031; full migration: 2035).</li>
-<li id="fn4">Executive Office of the President, <a href="https://www.whitehouse.gov/briefing-room/presidential-actions/" target="_blank" rel="noopener noreferrer">Executive Order 14412 on Post-Quantum Cryptography Migration</a> (High-Value Assets key establishment: 31 Dec 2030; digital signatures: 31 Dec 2031; contractor FIPS compliance: end-2030).</li>
-<li id="fn5">G7 Cyber Expert Group (CEG), <a href="https://home.treasury.gov/news/press-releases/jy2813" target="_blank" rel="noopener noreferrer">Fundamental Elements for Quantum Readiness in Financial Services</a> (Published 13 January 2026; 2030–2032 critical systems transition window).</li>
+<li id="fn3">UK National Cyber Security Centre (NCSC), <a href="https://www.ncsc.gov.uk/guidance/pqc-migration-timelines" target="_blank" rel="noopener noreferrer">Timelines for Migration to Post-Quantum Cryptography</a> (Discovery milestone: 2028; high-priority milestone: 2031; full migration: 2035).</li>
+<li id="fn4">Executive Office of the President, <a href="https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/" target="_blank" rel="noopener noreferrer">Executive Order 14412 on Post-Quantum Cryptography Migration</a> (High-Value Assets key establishment: 31 Dec 2030; digital signatures: 31 Dec 2031; contractor FIPS compliance: end-2030).</li>
+<li id="fn5">G7 Cyber Expert Group (CEG), <a href="https://home.treasury.gov/news/press-releases/sb0355" target="_blank" rel="noopener noreferrer">Roadmap for Coordinating the Transition to Post-Quantum Cryptography in the Financial Sector</a> (Published 12 January 2026; 2030–2032 critical systems transition window).</li>
 </ol>
 </section>

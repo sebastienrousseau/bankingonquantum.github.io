@@ -1,8 +1,8 @@
 ---
 name: "Banking On Quantum"
 short_name: "bankingonquantum"
-title: "PQC Migration: Inventory, CBOM, Hybrid TLS & HSM Architecture"
-description: "Deep technical guide on executing a post-quantum cryptographic migration across banking networks."
+title: "PQC Migration: Inventory, CBOM, Hybrid TLS & HSMs"
+description: "Six-stage PQC migration for banks: CBOM discovery, risk scoring, hybrid TLS 1.3 with ML-KEM-768, HSM upgrades and ML-DSA signatures for ISO 20022."
 keywords: "CBOM banking, post-quantum cryptography architecture, hybrid TLS 1.3, FIPS 203, FIPS 204"
 author: "Sebastien Rousseau"
 date: "2026-09-01"
@@ -14,7 +14,7 @@ banner: "https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp"
 banner_alt: "Banking On Quantum — Quantum Computing Infrastructure and Dilution Refrigerator"
 ---
 
-# PQC Migration: Technical Architecture & CBOM
+## PQC Migration: Technical Architecture & CBOM
 
 Every cryptographic migration fails if it starts with algorithm replacement instead of asset discovery. In large banking architectures, cryptographic primitives are embedded across legacy COBOL runtimes, Java microservices, API gateways, database encryption layers, and third-party vendor appliances.
 

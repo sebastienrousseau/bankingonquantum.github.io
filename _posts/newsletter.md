@@ -1,7 +1,7 @@
 ---
 name: "Banking On Quantum"
 short_name: "bankingonquantum"
-title: "The Quantum-Safe Briefing: Monthly Intelligence for Financial Leaders"
+title: "The Quantum-Safe Briefing: Monthly PQC Intelligence"
 description: "Monthly executive newsletter delivering regulator-accurate analysis, migration benchmarks, and cryptographic engineering updates."
 keywords: "The Quantum-Safe Briefing, quantum banking newsletter, PQC intelligence, financial cryptography newsletter"
 author: "Sebastien Rousseau"
@@ -14,7 +14,7 @@ banner: "https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp"
 banner_alt: "Banking On Quantum — Quantum Computing Infrastructure and Dilution Refrigerator"
 ---
 
-# The Quantum-Safe Briefing
+## The Quantum-Safe Briefing
 
 *Curated by Sebastien Rousseau · Read by CISOs, Treasury Heads & Risk Committees Worldwide*
 

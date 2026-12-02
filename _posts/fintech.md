@@ -14,7 +14,7 @@ banner: "https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp"
 banner_alt: "Banking On Quantum — Quantum Computing Infrastructure and Dilution Refrigerator"
 ---
 
-# Fintech & Scale-ups: Passing Bank Security Audits
+## Fintech & Scale-ups: Passing Bank Security Audits
 
 As Tier-1 global banks initiate their post-quantum migration programmes, third-party vendor risk assessments are undergoing radical changes. Under European DORA regulations and US Fed supervisory reviews, banks cannot certify their own perimeter without verifying the cryptographic agility of their fintech partners.
 

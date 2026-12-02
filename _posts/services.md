@@ -14,7 +14,7 @@ banner: "https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp"
 banner_alt: "Banking On Quantum — Dilution Refrigerator and Quantum Computing Infrastructure"
 ---
 
-# Technical Advisory & Cryptographic Engineering
+## Technical Advisory & Cryptographic Engineering
 
 Independent practitioner guidance and cryptographic architecture review for banks, clearing houses, and financial market infrastructures preparing for the quantum transition.
 

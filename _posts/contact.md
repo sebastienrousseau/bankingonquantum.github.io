@@ -17,7 +17,7 @@ form_origin: "https://formspree.io"
 form_action: "https://formspree.io/f/contact"
 ---
 
-# Contact & Quantum Advisory
+## Contact & Quantum Advisory
 
 Connect with our quantum cryptographers and engineering team to assess institutional readiness, explore research partnerships, or book speaking engagements.
 

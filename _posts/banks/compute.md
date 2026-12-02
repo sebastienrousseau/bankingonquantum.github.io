@@ -1,7 +1,7 @@
 ---
 name: "Banking On Quantum"
 short_name: "bankingonquantum"
-title: "Quantum Algorithms in Finance: Derivative Pricing, Risk & Optimization"
+title: "Quantum Algorithms in Finance: Pricing, Risk & Optimization"
 description: "Honest state of play on quantum computational finance: Monte Carlo acceleration, QAOA portfolio balancing, and HSBC/IBM benchmarks."
 keywords: "quantum finance algorithms, quantum monte carlo, QAE, QAOA banking, quantum derivative pricing"
 author: "Sebastien Rousseau"
@@ -14,7 +14,7 @@ banner: "https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp"
 banner_alt: "Banking On Quantum — Quantum Computing Infrastructure and Dilution Refrigerator"
 ---
 
-# Quantum Computational Finance: Reality vs. Hype
+## Quantum Computational Finance: Reality vs. Hype
 
 While hardware vendors frequently advertise imminent quantum supremacy across financial markets, financial institutions must distinguish between theoretical asymptotic speedups and what functions on today's noisy intermediate-scale quantum (NISQ) devices.
 

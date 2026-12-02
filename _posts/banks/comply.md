@@ -1,7 +1,7 @@
 ---
 name: "Banking On Quantum"
 short_name: "bankingonquantum"
-title: "Global PQC Regulatory Matrix: G7, US, EU, UK, Singapore & Israel"
+title: "Global Post-Quantum Regulatory Matrix for Banking"
 description: "Comprehensive, regulator-by-regulator mapping of post-quantum cryptographic mandates, discovery expectations, and compliance deadlines."
 keywords: "PQC regulation banking, DORA crypto agility, G7 cyber expert group, NIST CMVP 2026, MAS quantum advisory, HKMA index"
 author: "Sebastien Rousseau"
@@ -14,7 +14,7 @@ banner: "https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp"
 banner_alt: "Banking On Quantum — Dilution Refrigerator and Quantum Computing Infrastructure"
 ---
 
-# Global Post-Quantum Regulatory Matrix
+## Global Post-Quantum Regulatory Matrix
 
 Understanding what is legally binding versus what is supervisory guidance is essential for risk officers and legal counsels. Overclaiming regulatory mandates creates cynicism; underestimating supervisory discovery expectations leads to audit findings.
 
@@ -32,7 +32,7 @@ Understanding what is legally binding versus what is supervisory guidance is ess
 <tbody>
 <tr>
 <td><strong>G7 Cyber Expert Group</strong></td>
-<td>Financial Sector PQC Roadmap (13 Jan 2026)</td>
+<td>Financial Sector PQC Roadmap (12 Jan 2026)</td>
 <td>Supervisory Guidance</td>
 <td>2026: Discovery<br>2030–2032: Critical systems</td>
 <td>Co-chaired by US Treasury & Bank of England. Sets international coordination principles for cross-border banking. Cites BIS Project Leap.</td>

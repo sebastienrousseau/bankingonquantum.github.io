@@ -1,7 +1,7 @@
 ---
 name: "Banking On Quantum"
 short_name: "bankingonquantum"
-title: "Open Source Engineering Toolkit: KyberLib, hsh & Cryptographic Utilities"
+title: "Open Source PQC Toolkit: KyberLib, hsh & Crypto Utilities"
 description: "Production-grade, zero-allocation Rust libraries for post-quantum key encapsulation, secure password hashing, and financial messaging."
 keywords: "KyberLib, Rust PQC, ML-KEM Rust, hsh digest, open source financial cryptography"
 author: "Sebastien Rousseau"
@@ -14,7 +14,7 @@ banner: "https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp"
 banner_alt: "Banking On Quantum — Dilution Refrigerator and Quantum Computing Infrastructure"
 ---
 
-# Open Source Engineering Toolkit
+## Open Source Engineering Toolkit
 
 *45.7M+ Total Downloads · Apache-2.0 / MIT Dual License · Verified CycloneDX SBOMs*
 

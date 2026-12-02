@@ -1,7 +1,7 @@
 ---
 name: "Banking On Quantum"
 short_name: "bankingonquantum"
-title: "Research & Technical Essays: Quantum-Safe Banking Architecture"
+title: "Research Essays: Quantum-Safe Banking Architecture"
 description: "Sigstore-signed technical research essays, architectural breakdowns, and supervisory analysis for financial practitioners."
 keywords: "quantum finance research, PQC papers, CBOM technical essay, quantum banking whitepapers"
 author: "Sebastien Rousseau"
@@ -14,7 +14,7 @@ banner: "https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp"
 banner_alt: "Banking On Quantum — Dilution Refrigerator and Quantum Computing Infrastructure"
 ---
 
-# Practitioner Research & Technical Essays
+## Practitioner Research & Technical Essays
 
 All research published by Banking On Quantum is independently authored, practitioner-led, and cryptographically verified using Sigstore Cosign signatures.
 
