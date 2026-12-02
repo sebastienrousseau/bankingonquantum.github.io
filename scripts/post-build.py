@@ -182,10 +182,12 @@ def mark_noindex(base_path):
 
 
 def drop_outputs(base_path):
-    for name in DROPPED_OUTPUTS:
-        path = os.path.join(base_path, name)
-        if os.path.exists(path):
-            os.remove(path)
+    """Remove DROPPED_OUTPUTS wherever the generator wrote them (it puts a
+    news-sitemap.xml in every page directory as well as at the root)."""
+    for root, _dirs, files in os.walk(base_path):
+        for name in DROPPED_OUTPUTS:
+            if name in files:
+                os.remove(os.path.join(root, name))
 
 
 def fix_output(base_path):
