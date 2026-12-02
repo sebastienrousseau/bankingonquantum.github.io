@@ -10,18 +10,18 @@ CLOCK_DATA = {
     "last_verified": "2026-09-01",
     "deadlines": [
         {"date": "2026-01-31", "jurisdiction": "Israel", "title": "Bank of Israel Directive: PQC Roadmaps submitted", "binding": True, "source": "https://www.boi.org.il"},
-        {"date": "2026-01-13", "jurisdiction": "G7 Nations", "title": "G7 Cyber Expert Group Roadmap published", "binding": False, "source": "https://home.treasury.gov/news/press-releases/jy2813"},
+        {"date": "2026-01-12", "jurisdiction": "G7 Nations", "title": "G7 Cyber Expert Group Roadmap published", "binding": False, "source": "https://home.treasury.gov/news/press-releases/sb0355"},
         {"date": "2026-07-31", "jurisdiction": "Hong Kong", "title": "HKMA Quantum Preparedness Index Baseline (2.3/10)", "binding": False, "source": "https://www.hkma.gov.hk"},
-        {"date": "2026-09-21", "jurisdiction": "NIST CMVP", "title": "FIPS 140-2 modules to Historical List", "binding": True, "source": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/fips-140-2-transition"},
+        {"date": "2026-09-21", "jurisdiction": "NIST CMVP", "title": "FIPS 140-2 modules to Historical List", "binding": True, "source": "https://csrc.nist.gov/projects/fips-140-3-transition-effort"},
         {"date": "2026-12-31", "jurisdiction": "European Union", "title": "Member-state PQC migration strategies & pilots", "binding": False, "source": "https://digital-strategy.ec.europa.eu/en/library/commission-recommendation-post-quantum-cryptography"},
-        {"date": "2028-12-31", "jurisdiction": "United Kingdom", "title": "NCSC Cryptographic Discovery Milestone", "binding": False, "source": "https://www.ncsc.gov.uk/whitepaper/next-generation-cryptography-quantum-readiness"},
+        {"date": "2028-12-31", "jurisdiction": "United Kingdom", "title": "NCSC Cryptographic Discovery Milestone", "binding": False, "source": "https://www.ncsc.gov.uk/guidance/pqc-migration-timelines"},
         {"date": "2029-12-31", "jurisdiction": "Google", "title": "100% internal PQC encryption target", "binding": False, "source": "https://security.googleblog.com"},
-        {"date": "2030-12-31", "jurisdiction": "United States", "title": "Executive Order 14412: High-Value Assets Key Establishment Migration", "binding": True, "source": "https://www.whitehouse.gov/briefing-room/presidential-actions/"},
-        {"date": "2030-12-31", "jurisdiction": "United States", "title": "Federal Contractors FIPS PQC Compliance", "binding": True, "source": "https://www.whitehouse.gov/omb/management/"},
+        {"date": "2030-12-31", "jurisdiction": "United States", "title": "Executive Order 14412: High-Value Assets Key Establishment Migration", "binding": True, "source": "https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/"},
+        {"date": "2030-12-31", "jurisdiction": "United States", "title": "Federal Contractors FIPS PQC Compliance", "binding": True, "source": "https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf"},
         {"date": "2030-12-31", "jurisdiction": "European Union", "title": "High-risk critical financial infrastructure PQC transition target", "binding": False, "source": "https://digital-strategy.ec.europa.eu"},
-        {"date": "2031-12-31", "jurisdiction": "United States", "title": "Executive Order 14412: High-Value Assets Digital Signatures Complete", "binding": True, "source": "https://www.whitehouse.gov/omb/management/"},
+        {"date": "2031-12-31", "jurisdiction": "United States", "title": "Executive Order 14412: High-Value Assets Digital Signatures Complete", "binding": True, "source": "https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf"},
         {"date": "2031-12-31", "jurisdiction": "United Kingdom", "title": "NCSC High-Priority Infrastructure Transition Milestone", "binding": False, "source": "https://www.ncsc.gov.uk"},
-        {"date": "2035-12-31", "jurisdiction": "G7 Cyber Expert Group", "title": "Target deprecation horizon for legacy asymmetric algorithms (RSA/ECC)", "binding": False, "source": "https://home.treasury.gov/news/press-releases/jy2813"}
+        {"date": "2035-12-31", "jurisdiction": "G7 Cyber Expert Group", "title": "Target deprecation horizon for legacy asymmetric algorithms (RSA/ECC)", "binding": False, "source": "https://home.treasury.gov/news/press-releases/sb0355"}
     ]
 }
 
@@ -47,6 +47,19 @@ LLMS_PAGES = [
 ]
 
 NOT_FOUND_DIR = "404"
+# Pages kept out of search: the 404 page, the form thank-you page and the
+# old URLs that Cloudflare 301-redirects (platform, solutions, pricing).
+NOINDEX_DIRS = (NOT_FOUND_DIR, "thanks", "platform", "solutions", "pricing")
+# Generator outputs not to publish: _headers would add a CSP that blocks the
+# jsdelivr and Formspree hosts the pages use (the zone sets security headers),
+# and the site has no news articles for a Google News sitemap.
+DROPPED_OUTPUTS = ("_headers", "news-sitemap.xml")
+SECURITY_TXT = """Canonical: https://bankingonquantum.com/.well-known/security.txt
+Contact: mailto:sebastian.rousseau@gmail.com
+Expires: 2027-10-30T23:59:59Z
+Policy: https://sebastienrousseau.com/about/#security
+Preferred-Languages: en
+"""
 ROBOTS_META = re.compile(r'<meta name="robots" content="[^"]*">')
 CANONICAL = re.compile(r'<link rel="canonical" href="([^"]+)">')
 INDEX_HREF = re.compile(r'href="((?:' + re.escape(BASE_URL) + r')?/(?:[^"#?]*/)?)index\.html')
@@ -79,7 +92,7 @@ def write_sitemap():
     for root, _dirs, files in os.walk(OUTPUT_DIR):
         for f in files:
             rel_path = os.path.relpath(os.path.join(root, f), OUTPUT_DIR)
-            if f == "index.html" and not rel_path.startswith(NOT_FOUND_DIR + os.sep):
+            if f == "index.html" and rel_path.split(os.sep)[0] not in NOINDEX_DIRS:
                 pages.add(page_url(rel_path))
     entry = "  <url>\n    <loc>{}</loc>\n    <lastmod>2026-09-01</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>\n"
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -154,16 +167,25 @@ def fix_feeds(base_path):
                     f.write(fixed)
 
 
-def write_not_found_page(base_path):
-    """Serve the 404 page for any missing path (root 404.html), unindexed."""
-    page = os.path.join(base_path, NOT_FOUND_DIR, "index.html")
-    if not os.path.exists(page):
-        return
-    with open(page, "r", encoding="utf-8") as f:
-        content = ROBOTS_META.sub('<meta name="robots" content="noindex, follow">', f.read())
-    for target in (page, os.path.join(base_path, "404.html")):
-        with open(target, "w", encoding="utf-8") as f:
-            f.write(content)
+def mark_noindex(base_path):
+    """Keep NOINDEX_DIRS out of search; serve the 404 page at the root 404.html."""
+    for name in NOINDEX_DIRS:
+        page = os.path.join(base_path, name, "index.html")
+        if not os.path.exists(page):
+            continue
+        with open(page, "r", encoding="utf-8") as f:
+            content = ROBOTS_META.sub('<meta name="robots" content="noindex, follow">', f.read())
+        targets = [page] + ([os.path.join(base_path, "404.html")] if name == NOT_FOUND_DIR else [])
+        for target in targets:
+            with open(target, "w", encoding="utf-8") as f:
+                f.write(content)
+
+
+def drop_outputs(base_path):
+    for name in DROPPED_OUTPUTS:
+        path = os.path.join(base_path, name)
+        if os.path.exists(path):
+            os.remove(path)
 
 
 def fix_output(base_path):
@@ -172,7 +194,8 @@ def fix_output(base_path):
     for html_file in glob.glob(f"{base_path}/**/*.html", recursive=True):
         fix_html(html_file)
     fix_feeds(base_path)
-    write_not_found_page(base_path)
+    mark_noindex(base_path)
+    drop_outputs(base_path)
 
 
 def post_build():
@@ -183,6 +206,7 @@ def post_build():
     count = write_sitemap()
     write_llms_txt()
     write_robots()
+    write_each("security.txt", SECURITY_TXT)
     for base_path in [OUTPUT_DIR, DOCS_DIR]:
         fix_output(base_path)
     write_each("CNAME", "bankingonquantum.com\n")
