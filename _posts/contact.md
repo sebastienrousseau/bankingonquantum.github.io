@@ -14,7 +14,7 @@ banner: "https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp"
 banner_alt: "Banking On Quantum — Quantum Computing Infrastructure and Dilution Refrigerator"
 nav_contact: true
 form_origin: "https://formspree.io"
-form_action: "https://formspree.io/f/contact"
+form_action: "https://formspree.io/f/mrgwokzz"
 ---
 
 ## Contact & Quantum Advisory
@@ -23,7 +23,8 @@ Connect with our quantum cryptographers and engineering team to assess instituti
 
 <div class="card" style="margin-top: 2rem;">
 <h2>Send a Brief</h2>
-<form action="https://formspree.io/f/contact" method="POST" class="stack" style="gap: 1rem; margin-top: 1rem;">
+<form action="https://formspree.io/f/mrgwokzz" method="POST" class="stack" style="gap: 1rem; margin-top: 1rem;">
+<input type="hidden" name="_subject" value="Contact: bankingonquantum.com">
 <div>
 <label for="name"><strong>Full Name *</strong></label>
 <input type="text" id="name" name="name" required placeholder="Jane Doe" style="width: 100%; padding: 0.6rem; border-radius: 6px; border: 1px solid var(--border-color); background: var(--bg-surface); color: var(--text-color);">

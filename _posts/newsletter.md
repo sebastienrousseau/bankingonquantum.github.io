@@ -24,7 +24,8 @@ A monthly executive intelligence briefing analyzing the technical, regulatory, a
 <h2 class="h3 fw-bold text-headline mb-2">Subscribe to the Briefing</h2>
 <p class="text-muted mb-4">Zero vendor marketing. Zero sensationalism. Just regulator-accurate analysis, code walkthroughs, and deadline updates.</p>
   
-<form action="https://formspree.io/f/mqkvrvbw" method="POST" class="d-flex flex-column gap-3 max-w-md mx-auto text-start">
+<form action="https://formspree.io/f/mrgwokzz" method="POST" class="d-flex flex-column gap-3 max-w-md mx-auto text-start">
+<input type="hidden" name="_subject" value="Newsletter signup: bankingonquantum.com">
 <div>
 <label for="newsletterEmail" class="form-label text-muted small fw-bold">Work Email Address</label>
 <input type="email" id="newsletterEmail" name="email" class="form-control" placeholder="name@institution.com" required>
