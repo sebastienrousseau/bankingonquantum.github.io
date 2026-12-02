@@ -11,11 +11,11 @@
     "topics": "https://bankingonquantum.com/api/agents/topics.json"
   },
   "site": {
-    "description": "A site built with SSG",
+    "description": "Prepare financial institutions for the post-quantum era with Post-Quantum Cryptography (PQC), Quantum Key Distribution (QKD), and quantum algorithms.",
     "language": "en-GB",
-    "name": "MySsgSite",
-    "title": "",
+    "name": "Banking On Quantum",
+    "title": "Banking On Quantum — Post-Quantum Cryptography & Quantum Computing in Banking",
     "url": "https://bankingonquantum.com"
   },
-  "version": "0.0.58"
+  "version": "0.0.77"
 }

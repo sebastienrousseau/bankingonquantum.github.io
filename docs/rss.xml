@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Post-Quantum Cryptography for Banks &amp; Payments</title>
+    <title>Post-Quantum Cryptography for Banks</title>
     <link>https://bankingonquantum.com/</link>
     <description>Independent research, a board-ready readiness index, and open-source cryptography for banks and payment networks preparing for the post-quantum era.</description>
     <atom:link href="https://bankingonquantum.com/rss.xml" rel="self" type="application/rss+xml"/>
@@ -18,26 +18,17 @@
     <item>
       <title>Accessibility Statement | Banking On Quantum</title>
       <link>https://bankingonquantum.com/accessibility/</link>
-      <description>Accessibility conformance standards for Banking On Quantum, adhering to WCAG 2.2 Level AAA standards.</description>
+      <description>How Banking On Quantum meets WCAG 2.2 Level AAA: 7:1 contrast, full keyboard navigation, semantic landmarks and reduced-motion support.</description>
       <guid isPermaLink="true">https://bankingonquantum.com/accessibility/</guid>
       <pubDate></pubDate>
       <author>The Banking On Quantum Team</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
-      <title>Bank Programmes & Case Studies: Quantum Deployments in Practice</title>
+      <title>Bank Quantum Programmes & Case Studies in Practice</title>
       <link>https://bankingonquantum.com/case-studies/</link>
       <description>Public bank disclosures and research benchmarks across algorithmic trading, risk simulation, and optical quantum key distribution.</description>
       <guid isPermaLink="true">https://bankingonquantum.com/case-studies/</guid>
-      <pubDate></pubDate>
-      <author>Sebastien Rousseau</author>
-      <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>Banks & Payment Infrastructures: The Quantum Architecture Blueprint</title>
-      <link>https://bankingonquantum.com/banks/</link>
-      <description>End-to-end PQC migration blueprint for core banking ledgers, SWIFT MT/MX rails, hybrid TLS tunnels, and hardware security modules.</description>
-      <guid isPermaLink="true">https://bankingonquantum.com/banks/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
@@ -61,10 +52,28 @@
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
-      <title>Board & Risk Committee Briefing: Fiduciary Oversight in the Quantum Era</title>
+      <title>Banks & Payments: Quantum-Safe Architecture Blueprint</title>
+      <link>https://bankingonquantum.com/banks/</link>
+      <description>End-to-end PQC migration blueprint for core banking ledgers, SWIFT MT/MX rails, hybrid TLS tunnels, and hardware security modules.</description>
+      <guid isPermaLink="true">https://bankingonquantum.com/banks/</guid>
+      <pubDate></pubDate>
+      <author>Sebastien Rousseau</author>
+      <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
+    </item>
+    <item>
+      <title>Board & Risk Committee Briefing on Quantum Risk</title>
       <link>https://bankingonquantum.com/boards/</link>
       <description>Boardroom-level guidance for Non-Executive Directors, Chief Risk Officers, and Audit Committees on quantum cryptographic exposure.</description>
       <guid isPermaLink="true">https://bankingonquantum.com/boards/</guid>
+      <pubDate></pubDate>
+      <author>Sebastien Rousseau</author>
+      <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
+    </item>
+    <item>
+      <title>FAQs: Quantum-Safe Banking & PQC Regulation</title>
+      <link>https://bankingonquantum.com/faqs/</link>
+      <description>Accurate, practitioner-verified answers regarding post-quantum cryptography timelines, regulatory mandates, and financial algorithms.</description>
+      <guid isPermaLink="true">https://bankingonquantum.com/faqs/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
@@ -79,15 +88,6 @@
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
-      <title>Frequently Asked Questions: Quantum-Safe Banking & Regulation</title>
-      <link>https://bankingonquantum.com/faqs/</link>
-      <description>Accurate, practitioner-verified answers regarding post-quantum cryptography timelines, regulatory mandates, and financial algorithms.</description>
-      <guid isPermaLink="true">https://bankingonquantum.com/faqs/</guid>
-      <pubDate></pubDate>
-      <author>Sebastien Rousseau</author>
-      <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
       <title>Get in Touch | Banking On Quantum</title>
       <link>https://bankingonquantum.com/contact/</link>
       <description>Contact the Banking On Quantum team for PQC readiness assessments, keynote speaking, and quantum algorithmic advisory.</description>
@@ -97,7 +97,7 @@
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
-      <title>Global PQC Regulatory Matrix: G7, US, EU, UK, Singapore & Israel</title>
+      <title>Global Post-Quantum Regulatory Matrix for Banking</title>
       <link>https://bankingonquantum.com/banks/comply/</link>
       <description>Comprehensive, regulator-by-regulator mapping of post-quantum cryptographic mandates, discovery expectations, and compliance deadlines.</description>
       <guid isPermaLink="true">https://bankingonquantum.com/banks/comply/</guid>
@@ -106,7 +106,7 @@
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
-      <title>Independent Vendor Landscape: Discovery, PQC Libraries, HSMs & PKI</title>
+      <title>Independent PQC Vendor Landscape: Libraries, HSMs & PKI</title>
       <link>https://bankingonquantum.com/vendors/</link>
       <description>Vendor-neutral analysis of commercial post-quantum software vendors, orchestration platforms, and hardware providers.</description>
       <guid isPermaLink="true">https://bankingonquantum.com/vendors/</guid>
@@ -124,7 +124,7 @@
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
-      <title>Open Source Engineering Toolkit: KyberLib, hsh & Cryptographic Utilities</title>
+      <title>Open Source PQC Toolkit: KyberLib, hsh & Crypto Utilities</title>
       <link>https://bankingonquantum.com/toolkit/</link>
       <description>Production-grade, zero-allocation Rust libraries for post-quantum key encapsulation, secure password hashing, and financial messaging.</description>
       <guid isPermaLink="true">https://bankingonquantum.com/toolkit/</guid>
@@ -133,9 +133,9 @@
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
-      <title>PQC Migration: Inventory, CBOM, Hybrid TLS & HSM Architecture</title>
+      <title>PQC Migration: Inventory, CBOM, Hybrid TLS & HSMs</title>
       <link>https://bankingonquantum.com/banks/secure/</link>
-      <description>Deep technical guide on executing a post-quantum cryptographic migration across banking networks.</description>
+      <description>Six-stage PQC migration for banks: CBOM discovery, risk scoring, hybrid TLS 1.3 with ML-KEM-768, HSM upgrades and ML-DSA signatures for ISO 20022.</description>
       <guid isPermaLink="true">https://bankingonquantum.com/banks/secure/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
@@ -144,14 +144,14 @@
     <item>
       <title>Page Not Found | Banking On Quantum</title>
       <link>https://bankingonquantum.com/404/</link>
-      <description>The page you are looking for does not exist or has been moved.</description>
+      <description>The page you requested could not be found on Banking On Quantum. Return to the homepage to browse PQC research, regulation and tools for banks.</description>
       <guid isPermaLink="true">https://bankingonquantum.com/404/</guid>
       <pubDate></pubDate>
       <author>The Banking On Quantum Team</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
-      <title>Post-Quantum Banking Resilience Index (PQ-BRI): Interactive Scorecard</title>
+      <title>Post-Quantum Banking Resilience Index (PQ-BRI) Scorecard</title>
       <link>https://bankingonquantum.com/scorecard/</link>
       <description>Interactive self-assessment evaluating financial institution quantum readiness across 6 core governance and cryptographic dimensions.</description>
       <guid isPermaLink="true">https://bankingonquantum.com/scorecard/</guid>
@@ -162,14 +162,14 @@
     <item>
       <title>Privacy Policy | Banking On Quantum</title>
       <link>https://bankingonquantum.com/privacy/</link>
-      <description>Privacy policy and data governance practices for Banking On Quantum.</description>
+      <description>Banking On Quantum privacy policy: no third-party analytics or tracking cookies, contact data used only to reply, and visitor data never sold.</description>
       <guid isPermaLink="true">https://bankingonquantum.com/privacy/</guid>
       <pubDate></pubDate>
       <author>The Banking On Quantum Team</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
-      <title>Quantum Algorithms in Finance: Derivative Pricing, Risk & Optimization</title>
+      <title>Quantum Algorithms in Finance: Pricing, Risk & Optimization</title>
       <link>https://bankingonquantum.com/banks/compute/</link>
       <description>Honest state of play on quantum computational finance: Monte Carlo acceleration, QAOA portfolio balancing, and HSBC/IBM benchmarks.</description>
       <guid isPermaLink="true">https://bankingonquantum.com/banks/compute/</guid>
@@ -178,7 +178,16 @@
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
-      <title>Research & Technical Essays: Quantum-Safe Banking Architecture</title>
+      <title>Quantum-Safe Deadline Tracker: Global PQC Regulatory Clock</title>
+      <link>https://bankingonquantum.com/clock/</link>
+      <description>Verified timeline of global post-quantum cryptographic deadlines, supervisory milestones, and hardware sunsets.</description>
+      <guid isPermaLink="true">https://bankingonquantum.com/clock/</guid>
+      <pubDate></pubDate>
+      <author>Sebastien Rousseau</author>
+      <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
+    </item>
+    <item>
+      <title>Research Essays: Quantum-Safe Banking Architecture</title>
       <link>https://bankingonquantum.com/research/</link>
       <description>Sigstore-signed technical research essays, architectural breakdowns, and supervisory analysis for financial practitioners.</description>
       <guid isPermaLink="true">https://bankingonquantum.com/research/</guid>
@@ -216,7 +225,7 @@
     <item>
       <title>Terms of Use | Banking On Quantum</title>
       <link>https://bankingonquantum.com/terms/</link>
-      <description>Terms of service and usage conditions for Banking On Quantum.</description>
+      <description>Terms of use for Banking On Quantum: copyright in published research and analysis, and why site content is information, not legal or investment advice.</description>
       <guid isPermaLink="true">https://bankingonquantum.com/terms/</guid>
       <pubDate></pubDate>
       <author>The Banking On Quantum Team</author>
@@ -225,26 +234,17 @@
     <item>
       <title>Thank You | Banking On Quantum</title>
       <link>https://bankingonquantum.com/thanks/</link>
-      <description>Thank you for reaching out to Banking On Quantum.</description>
+      <description>Thank you for contacting Banking On Quantum. Your enquiry has been received and a member of the technical advisory team will reply shortly.</description>
       <guid isPermaLink="true">https://bankingonquantum.com/thanks/</guid>
       <pubDate></pubDate>
       <author>The Banking On Quantum Team</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
-      <title>The Quantum-Safe Briefing: Monthly Intelligence for Financial Leaders</title>
+      <title>The Quantum-Safe Briefing: Monthly PQC Intelligence</title>
       <link>https://bankingonquantum.com/newsletter/</link>
       <description>Monthly executive newsletter delivering regulator-accurate analysis, migration benchmarks, and cryptographic engineering updates.</description>
       <guid isPermaLink="true">https://bankingonquantum.com/newsletter/</guid>
-      <pubDate></pubDate>
-      <author>Sebastien Rousseau</author>
-      <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
-    </item>
-    <item>
-      <title>The Quantum-Safe Deadline Tracker: Global Regulatory & Technology Clock</title>
-      <link>https://bankingonquantum.com/clock/</link>
-      <description>Verified timeline of global post-quantum cryptographic deadlines, supervisory milestones, and hardware sunsets.</description>
-      <guid isPermaLink="true">https://bankingonquantum.com/clock/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>

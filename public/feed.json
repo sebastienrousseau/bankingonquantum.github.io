@@ -8,7 +8,7 @@
           "name": "The Banking On Quantum Team"
         }
       ],
-      "content_html": "The page you are looking for does not exist or has been moved.",
+      "content_html": "The page you requested could not be found on Banking On Quantum. Return to the homepage to browse PQC research, regulation and tools for banks.",
       "date_modified": "",
       "date_published": "",
       "id": "https://bankingonquantum.com/404/",
@@ -38,7 +38,7 @@
           "name": "The Banking On Quantum Team"
         }
       ],
-      "content_html": "Accessibility conformance standards for Banking On Quantum, adhering to WCAG 2.2 Level AAA standards.",
+      "content_html": "How Banking On Quantum meets WCAG 2.2 Level AAA: 7:1 contrast, full keyboard navigation, semantic landmarks and reduced-motion support.",
       "date_modified": "",
       "date_published": "",
       "id": "https://bankingonquantum.com/accessibility/",
@@ -59,7 +59,7 @@
       "id": "https://bankingonquantum.com/banks/",
       "language": "en-GB",
       "tags": [],
-      "title": "Banks & Payment Infrastructures: The Quantum Architecture Blueprint",
+      "title": "Banks & Payments: Quantum-Safe Architecture Blueprint",
       "url": "https://bankingonquantum.com/banks/"
     },
     {
@@ -74,7 +74,7 @@
       "id": "https://bankingonquantum.com/banks/comply/",
       "language": "en-GB",
       "tags": [],
-      "title": "Global PQC Regulatory Matrix: G7, US, EU, UK, Singapore & Israel",
+      "title": "Global Post-Quantum Regulatory Matrix for Banking",
       "url": "https://bankingonquantum.com/banks/comply/"
     },
     {
@@ -89,7 +89,7 @@
       "id": "https://bankingonquantum.com/banks/compute/",
       "language": "en-GB",
       "tags": [],
-      "title": "Quantum Algorithms in Finance: Derivative Pricing, Risk & Optimization",
+      "title": "Quantum Algorithms in Finance: Pricing, Risk & Optimization",
       "url": "https://bankingonquantum.com/banks/compute/"
     },
     {
@@ -98,13 +98,13 @@
           "name": "Sebastien Rousseau"
         }
       ],
-      "content_html": "Deep technical guide on executing a post-quantum cryptographic migration across banking networks.",
+      "content_html": "Six-stage PQC migration for banks: CBOM discovery, risk scoring, hybrid TLS 1.3 with ML-KEM-768, HSM upgrades and ML-DSA signatures for ISO 20022.",
       "date_modified": "",
       "date_published": "",
       "id": "https://bankingonquantum.com/banks/secure/",
       "language": "en-GB",
       "tags": [],
-      "title": "PQC Migration: Inventory, CBOM, Hybrid TLS & HSM Architecture",
+      "title": "PQC Migration: Inventory, CBOM, Hybrid TLS & HSMs",
       "url": "https://bankingonquantum.com/banks/secure/"
     },
     {
@@ -119,7 +119,7 @@
       "id": "https://bankingonquantum.com/boards/",
       "language": "en-GB",
       "tags": [],
-      "title": "Board & Risk Committee Briefing: Fiduciary Oversight in the Quantum Era",
+      "title": "Board & Risk Committee Briefing on Quantum Risk",
       "url": "https://bankingonquantum.com/boards/"
     },
     {
@@ -134,7 +134,7 @@
       "id": "https://bankingonquantum.com/case-studies/",
       "language": "en-GB",
       "tags": [],
-      "title": "Bank Programmes & Case Studies: Quantum Deployments in Practice",
+      "title": "Bank Quantum Programmes & Case Studies in Practice",
       "url": "https://bankingonquantum.com/case-studies/"
     },
     {
@@ -149,7 +149,7 @@
       "id": "https://bankingonquantum.com/clock/",
       "language": "en-GB",
       "tags": [],
-      "title": "The Quantum-Safe Deadline Tracker: Global Regulatory & Technology Clock",
+      "title": "Quantum-Safe Deadline Tracker: Global PQC Regulatory Clock",
       "url": "https://bankingonquantum.com/clock/"
     },
     {
@@ -179,7 +179,7 @@
       "id": "https://bankingonquantum.com/faqs/",
       "language": "en-GB",
       "tags": [],
-      "title": "Frequently Asked Questions: Quantum-Safe Banking & Regulation",
+      "title": "FAQs: Quantum-Safe Banking & PQC Regulation",
       "url": "https://bankingonquantum.com/faqs/"
     },
     {
@@ -224,7 +224,7 @@
       "id": "https://bankingonquantum.com/newsletter/",
       "language": "en-GB",
       "tags": [],
-      "title": "The Quantum-Safe Briefing: Monthly Intelligence for Financial Leaders",
+      "title": "The Quantum-Safe Briefing: Monthly PQC Intelligence",
       "url": "https://bankingonquantum.com/newsletter/"
     },
     {
@@ -263,7 +263,7 @@
           "name": "The Banking On Quantum Team"
         }
       ],
-      "content_html": "Privacy policy and data governance practices for Banking On Quantum.",
+      "content_html": "Banking On Quantum privacy policy: no third-party analytics or tracking cookies, contact data used only to reply, and visitor data never sold.",
       "date_modified": "",
       "date_published": "",
       "id": "https://bankingonquantum.com/privacy/",
@@ -284,7 +284,7 @@
       "id": "https://bankingonquantum.com/research/",
       "language": "en-GB",
       "tags": [],
-      "title": "Research & Technical Essays: Quantum-Safe Banking Architecture",
+      "title": "Research Essays: Quantum-Safe Banking Architecture",
       "url": "https://bankingonquantum.com/research/"
     },
     {
@@ -299,7 +299,7 @@
       "id": "https://bankingonquantum.com/scorecard/",
       "language": "en-GB",
       "tags": [],
-      "title": "Post-Quantum Banking Resilience Index (PQ-BRI): Interactive Scorecard",
+      "title": "Post-Quantum Banking Resilience Index (PQ-BRI) Scorecard",
       "url": "https://bankingonquantum.com/scorecard/"
     },
     {
@@ -338,7 +338,7 @@
           "name": "The Banking On Quantum Team"
         }
       ],
-      "content_html": "Terms of service and usage conditions for Banking On Quantum.",
+      "content_html": "Terms of use for Banking On Quantum: copyright in published research and analysis, and why site content is information, not legal or investment advice.",
       "date_modified": "",
       "date_published": "",
       "id": "https://bankingonquantum.com/terms/",
@@ -353,7 +353,7 @@
           "name": "The Banking On Quantum Team"
         }
       ],
-      "content_html": "Thank you for reaching out to Banking On Quantum.",
+      "content_html": "Thank you for contacting Banking On Quantum. Your enquiry has been received and a member of the technical advisory team will reply shortly.",
       "date_modified": "",
       "date_published": "",
       "id": "https://bankingonquantum.com/thanks/",
@@ -374,7 +374,7 @@
       "id": "https://bankingonquantum.com/toolkit/",
       "language": "en-GB",
       "tags": [],
-      "title": "Open Source Engineering Toolkit: KyberLib, hsh & Cryptographic Utilities",
+      "title": "Open Source PQC Toolkit: KyberLib, hsh & Crypto Utilities",
       "url": "https://bankingonquantum.com/toolkit/"
     },
     {
@@ -404,11 +404,11 @@
       "id": "https://bankingonquantum.com/vendors/",
       "language": "en-GB",
       "tags": [],
-      "title": "Independent Vendor Landscape: Discovery, PQC Libraries, HSMs & PKI",
+      "title": "Independent PQC Vendor Landscape: Libraries, HSMs & PKI",
       "url": "https://bankingonquantum.com/vendors/"
     }
   ],
   "language": "en-GB",
-  "title": "MySsgSite",
+  "title": "Banking On Quantum",
   "version": "https://jsonfeed.org/version/1.1"
 }

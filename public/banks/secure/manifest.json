@@ -1,6 +1,6 @@
 {
   "background_color": "#ffffff",
-  "description": "Deep technical guide on executing a post-quantum cryptographic migration across banking networks.",
+  "description": "Six-stage PQC migration for banks: CBOM discovery, risk scoring, hybrid TLS 1.3 with ML-KEM-768, HSM upgrades and ML-DSA",
   "display": "standalone",
   "icons": [
     {

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>MySsgSite</title>
+  <title>Banking On Quantum</title>
   <link href="https://bankingonquantum.com/atom.xml" rel="self" type="application/atom+xml"/>
   <link href="https://bankingonquantum.com"/>
   <id>https://bankingonquantum.com</id>
@@ -11,7 +11,7 @@
     <id>https://bankingonquantum.com/404/</id>
     <updated></updated>
     <published></published>
-    <summary>The page you are looking for does not exist or has been moved.</summary>
+    <summary>The page you requested could not be found on Banking On Quantum. Return to the homepage to browse PQC research, regulation and tools for banks.</summary>
     <author><name>The Banking On Quantum Team</name></author>
   </entry>
   <entry>
@@ -29,11 +29,11 @@
     <id>https://bankingonquantum.com/accessibility/</id>
     <updated></updated>
     <published></published>
-    <summary>Accessibility conformance standards for Banking On Quantum, adhering to WCAG 2.2 Level AAA standards.</summary>
+    <summary>How Banking On Quantum meets WCAG 2.2 Level AAA: 7:1 contrast, full keyboard navigation, semantic landmarks and reduced-motion support.</summary>
     <author><name>The Banking On Quantum Team</name></author>
   </entry>
   <entry>
-    <title>Banks &amp; Payment Infrastructures: The Quantum Architecture Blueprint</title>
+    <title>Banks &amp; Payments: Quantum-Safe Architecture Blueprint</title>
     <link href="https://bankingonquantum.com/banks/"/>
     <id>https://bankingonquantum.com/banks/</id>
     <updated></updated>
@@ -42,7 +42,7 @@
     <author><name>Sebastien Rousseau</name></author>
   </entry>
   <entry>
-    <title>Global PQC Regulatory Matrix: G7, US, EU, UK, Singapore &amp; Israel</title>
+    <title>Global Post-Quantum Regulatory Matrix for Banking</title>
     <link href="https://bankingonquantum.com/banks/comply/"/>
     <id>https://bankingonquantum.com/banks/comply/</id>
     <updated></updated>
@@ -51,7 +51,7 @@
     <author><name>Sebastien Rousseau</name></author>
   </entry>
   <entry>
-    <title>Quantum Algorithms in Finance: Derivative Pricing, Risk &amp; Optimization</title>
+    <title>Quantum Algorithms in Finance: Pricing, Risk &amp; Optimization</title>
     <link href="https://bankingonquantum.com/banks/compute/"/>
     <id>https://bankingonquantum.com/banks/compute/</id>
     <updated></updated>
@@ -60,16 +60,16 @@
     <author><name>Sebastien Rousseau</name></author>
   </entry>
   <entry>
-    <title>PQC Migration: Inventory, CBOM, Hybrid TLS &amp; HSM Architecture</title>
+    <title>PQC Migration: Inventory, CBOM, Hybrid TLS &amp; HSMs</title>
     <link href="https://bankingonquantum.com/banks/secure/"/>
     <id>https://bankingonquantum.com/banks/secure/</id>
     <updated></updated>
     <published></published>
-    <summary>Deep technical guide on executing a post-quantum cryptographic migration across banking networks.</summary>
+    <summary>Six-stage PQC migration for banks: CBOM discovery, risk scoring, hybrid TLS 1.3 with ML-KEM-768, HSM upgrades and ML-DSA signatures for ISO 20022.</summary>
     <author><name>Sebastien Rousseau</name></author>
   </entry>
   <entry>
-    <title>Board &amp; Risk Committee Briefing: Fiduciary Oversight in the Quantum Era</title>
+    <title>Board &amp; Risk Committee Briefing on Quantum Risk</title>
     <link href="https://bankingonquantum.com/boards/"/>
     <id>https://bankingonquantum.com/boards/</id>
     <updated></updated>
@@ -78,7 +78,7 @@
     <author><name>Sebastien Rousseau</name></author>
   </entry>
   <entry>
-    <title>Bank Programmes &amp; Case Studies: Quantum Deployments in Practice</title>
+    <title>Bank Quantum Programmes &amp; Case Studies in Practice</title>
     <link href="https://bankingonquantum.com/case-studies/"/>
     <id>https://bankingonquantum.com/case-studies/</id>
     <updated></updated>
@@ -87,7 +87,7 @@
     <author><name>Sebastien Rousseau</name></author>
   </entry>
   <entry>
-    <title>The Quantum-Safe Deadline Tracker: Global Regulatory &amp; Technology Clock</title>
+    <title>Quantum-Safe Deadline Tracker: Global PQC Regulatory Clock</title>
     <link href="https://bankingonquantum.com/clock/"/>
     <id>https://bankingonquantum.com/clock/</id>
     <updated></updated>
@@ -105,7 +105,7 @@
     <author><name>The Banking On Quantum Team</name></author>
   </entry>
   <entry>
-    <title>Frequently Asked Questions: Quantum-Safe Banking &amp; Regulation</title>
+    <title>FAQs: Quantum-Safe Banking &amp; PQC Regulation</title>
     <link href="https://bankingonquantum.com/faqs/"/>
     <id>https://bankingonquantum.com/faqs/</id>
     <updated></updated>
@@ -132,7 +132,7 @@
     <author><name>The Banking On Quantum Team</name></author>
   </entry>
   <entry>
-    <title>The Quantum-Safe Briefing: Monthly Intelligence for Financial Leaders</title>
+    <title>The Quantum-Safe Briefing: Monthly PQC Intelligence</title>
     <link href="https://bankingonquantum.com/newsletter/"/>
     <id>https://bankingonquantum.com/newsletter/</id>
     <updated></updated>
@@ -164,11 +164,11 @@
     <id>https://bankingonquantum.com/privacy/</id>
     <updated></updated>
     <published></published>
-    <summary>Privacy policy and data governance practices for Banking On Quantum.</summary>
+    <summary>Banking On Quantum privacy policy: no third-party analytics or tracking cookies, contact data used only to reply, and visitor data never sold.</summary>
     <author><name>The Banking On Quantum Team</name></author>
   </entry>
   <entry>
-    <title>Research &amp; Technical Essays: Quantum-Safe Banking Architecture</title>
+    <title>Research Essays: Quantum-Safe Banking Architecture</title>
     <link href="https://bankingonquantum.com/research/"/>
     <id>https://bankingonquantum.com/research/</id>
     <updated></updated>
@@ -177,7 +177,7 @@
     <author><name>Sebastien Rousseau</name></author>
   </entry>
   <entry>
-    <title>Post-Quantum Banking Resilience Index (PQ-BRI): Interactive Scorecard</title>
+    <title>Post-Quantum Banking Resilience Index (PQ-BRI) Scorecard</title>
     <link href="https://bankingonquantum.com/scorecard/"/>
     <id>https://bankingonquantum.com/scorecard/</id>
     <updated></updated>
@@ -209,7 +209,7 @@
     <id>https://bankingonquantum.com/terms/</id>
     <updated></updated>
     <published></published>
-    <summary>Terms of service and usage conditions for Banking On Quantum.</summary>
+    <summary>Terms of use for Banking On Quantum: copyright in published research and analysis, and why site content is information, not legal or investment advice.</summary>
     <author><name>The Banking On Quantum Team</name></author>
   </entry>
   <entry>
@@ -218,11 +218,11 @@
     <id>https://bankingonquantum.com/thanks/</id>
     <updated></updated>
     <published></published>
-    <summary>Thank you for reaching out to Banking On Quantum.</summary>
+    <summary>Thank you for contacting Banking On Quantum. Your enquiry has been received and a member of the technical advisory team will reply shortly.</summary>
     <author><name>The Banking On Quantum Team</name></author>
   </entry>
   <entry>
-    <title>Open Source Engineering Toolkit: KyberLib, hsh &amp; Cryptographic Utilities</title>
+    <title>Open Source PQC Toolkit: KyberLib, hsh &amp; Crypto Utilities</title>
     <link href="https://bankingonquantum.com/toolkit/"/>
     <id>https://bankingonquantum.com/toolkit/</id>
     <updated></updated>
@@ -240,7 +240,7 @@
     <author><name>Sebastien Rousseau</name></author>
   </entry>
   <entry>
-    <title>Independent Vendor Landscape: Discovery, PQC Libraries, HSMs &amp; PKI</title>
+    <title>Independent PQC Vendor Landscape: Libraries, HSMs &amp; PKI</title>
     <link href="https://bankingonquantum.com/vendors/"/>
     <id>https://bankingonquantum.com/vendors/</id>
     <updated></updated>

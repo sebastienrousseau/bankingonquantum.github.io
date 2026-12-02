@@ -1,0 +1,5 @@
+Canonical: https://bankingonquantum.com/.well-known/security.txt
+Contact: mailto:sebastian.rousseau@gmail.com
+Expires: 2027-10-30T23:59:59Z
+Policy: https://sebastienrousseau.com/about/#security
+Preferred-Languages: en

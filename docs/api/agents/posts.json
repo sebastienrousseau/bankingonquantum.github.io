@@ -10,7 +10,7 @@
   },
   {
     "date": "2026-09-01",
-    "description": "Accessibility conformance standards for Banking On Quantum, adhering to WCAG 2.2 Level AAA standards.",
+    "description": "How Banking On Quantum meets WCAG 2.2 Level AAA: 7:1 contrast, full keyboard navigation, semantic landmarks and reduced-motion support.",
     "locale": "en-GB",
     "tags": [],
     "title": "Accessibility Statement | Banking On Quantum",
@@ -22,7 +22,7 @@
     "description": "End-to-end PQC migration blueprint for core banking ledgers, SWIFT MT/MX rails, hybrid TLS tunnels, and hardware security modules.",
     "locale": "en-GB",
     "tags": [],
-    "title": "Banks & Payment Infrastructures: The Quantum Architecture Blueprint",
+    "title": "Banks & Payments: Quantum-Safe Architecture Blueprint",
     "url": "https://bankingonquantum.com/banks/",
     "wordCount": 329
   },
@@ -31,7 +31,7 @@
     "description": "Comprehensive, regulator-by-regulator mapping of post-quantum cryptographic mandates, discovery expectations, and compliance deadlines.",
     "locale": "en-GB",
     "tags": [],
-    "title": "Global PQC Regulatory Matrix: G7, US, EU, UK, Singapore & Israel",
+    "title": "Global Post-Quantum Regulatory Matrix for Banking",
     "url": "https://bankingonquantum.com/banks/comply/",
     "wordCount": 339
   },
@@ -40,16 +40,16 @@
     "description": "Honest state of play on quantum computational finance: Monte Carlo acceleration, QAOA portfolio balancing, and HSBC/IBM benchmarks.",
     "locale": "en-GB",
     "tags": [],
-    "title": "Quantum Algorithms in Finance: Derivative Pricing, Risk & Optimization",
+    "title": "Quantum Algorithms in Finance: Pricing, Risk & Optimization",
     "url": "https://bankingonquantum.com/banks/compute/",
     "wordCount": 227
   },
   {
     "date": "2026-09-01",
-    "description": "Deep technical guide on executing a post-quantum cryptographic migration across banking networks.",
+    "description": "Six-stage PQC migration for banks: CBOM discovery, risk scoring, hybrid TLS 1.3 with ML-KEM-768, HSM upgrades and ML-DSA signatures for ISO 20022.",
     "locale": "en-GB",
     "tags": [],
-    "title": "PQC Migration: Inventory, CBOM, Hybrid TLS & HSM Architecture",
+    "title": "PQC Migration: Inventory, CBOM, Hybrid TLS & HSMs",
     "url": "https://bankingonquantum.com/banks/secure/",
     "wordCount": 258
   },
@@ -58,7 +58,7 @@
     "description": "Boardroom-level guidance for Non-Executive Directors, Chief Risk Officers, and Audit Committees on quantum cryptographic exposure.",
     "locale": "en-GB",
     "tags": [],
-    "title": "Board & Risk Committee Briefing: Fiduciary Oversight in the Quantum Era",
+    "title": "Board & Risk Committee Briefing on Quantum Risk",
     "url": "https://bankingonquantum.com/boards/",
     "wordCount": 311
   },
@@ -67,7 +67,7 @@
     "description": "Public bank disclosures and research benchmarks across algorithmic trading, risk simulation, and optical quantum key distribution.",
     "locale": "en-GB",
     "tags": [],
-    "title": "Bank Programmes & Case Studies: Quantum Deployments in Practice",
+    "title": "Bank Quantum Programmes & Case Studies in Practice",
     "url": "https://bankingonquantum.com/case-studies/",
     "wordCount": 259
   },
@@ -76,7 +76,7 @@
     "description": "Verified timeline of global post-quantum cryptographic deadlines, supervisory milestones, and hardware sunsets.",
     "locale": "en-GB",
     "tags": [],
-    "title": "The Quantum-Safe Deadline Tracker: Global Regulatory & Technology Clock",
+    "title": "Quantum-Safe Deadline Tracker: Global PQC Regulatory Clock",
     "url": "https://bankingonquantum.com/clock/",
     "wordCount": 530
   },
@@ -94,7 +94,7 @@
     "description": "Accurate, practitioner-verified answers regarding post-quantum cryptography timelines, regulatory mandates, and financial algorithms.",
     "locale": "en-GB",
     "tags": [],
-    "title": "Frequently Asked Questions: Quantum-Safe Banking & Regulation",
+    "title": "FAQs: Quantum-Safe Banking & PQC Regulation",
     "url": "https://bankingonquantum.com/faqs/",
     "wordCount": 649
   },
@@ -112,9 +112,9 @@
     "description": "Independent research, a board-ready readiness index, and open-source cryptography for banks and payment networks preparing for the post-quantum era.",
     "locale": "en-GB",
     "tags": [],
-    "title": "Post-Quantum Cryptography for Banks & Payments",
+    "title": "Post-Quantum Cryptography for Banks",
     "url": "https://bankingonquantum.com/index.html",
-    "wordCount": 2850
+    "wordCount": 2855
   },
   {
     "date": "2026-09-01",
@@ -130,7 +130,7 @@
     "description": "Monthly executive newsletter delivering regulator-accurate analysis, migration benchmarks, and cryptographic engineering updates.",
     "locale": "en-GB",
     "tags": [],
-    "title": "The Quantum-Safe Briefing: Monthly Intelligence for Financial Leaders",
+    "title": "The Quantum-Safe Briefing: Monthly PQC Intelligence",
     "url": "https://bankingonquantum.com/newsletter/",
     "wordCount": 124
   },
@@ -154,7 +154,7 @@
   },
   {
     "date": "2026-09-01",
-    "description": "Privacy policy and data governance practices for Banking On Quantum.",
+    "description": "Banking On Quantum privacy policy: no third-party analytics or tracking cookies, contact data used only to reply, and visitor data never sold.",
     "locale": "en-GB",
     "tags": [],
     "title": "Privacy Policy | Banking On Quantum",
@@ -166,7 +166,7 @@
     "description": "Sigstore-signed technical research essays, architectural breakdowns, and supervisory analysis for financial practitioners.",
     "locale": "en-GB",
     "tags": [],
-    "title": "Research & Technical Essays: Quantum-Safe Banking Architecture",
+    "title": "Research Essays: Quantum-Safe Banking Architecture",
     "url": "https://bankingonquantum.com/research/",
     "wordCount": 426
   },
@@ -175,7 +175,7 @@
     "description": "Interactive self-assessment evaluating financial institution quantum readiness across 6 core governance and cryptographic dimensions.",
     "locale": "en-GB",
     "tags": [],
-    "title": "Post-Quantum Banking Resilience Index (PQ-BRI): Interactive Scorecard",
+    "title": "Post-Quantum Banking Resilience Index (PQ-BRI) Scorecard",
     "url": "https://bankingonquantum.com/scorecard/",
     "wordCount": 410
   },
@@ -199,7 +199,7 @@
   },
   {
     "date": "2026-09-01",
-    "description": "Terms of service and usage conditions for Banking On Quantum.",
+    "description": "Terms of use for Banking On Quantum: copyright in published research and analysis, and why site content is information, not legal or investment advice.",
     "locale": "en-GB",
     "tags": [],
     "title": "Terms of Use | Banking On Quantum",
@@ -208,7 +208,7 @@
   },
   {
     "date": "2026-09-01",
-    "description": "Thank you for reaching out to Banking On Quantum.",
+    "description": "Thank you for contacting Banking On Quantum. Your enquiry has been received and a member of the technical advisory team will reply shortly.",
     "locale": "en-GB",
     "tags": [],
     "title": "Thank You | Banking On Quantum",
@@ -220,7 +220,7 @@
     "description": "Production-grade, zero-allocation Rust libraries for post-quantum key encapsulation, secure password hashing, and financial messaging.",
     "locale": "en-GB",
     "tags": [],
-    "title": "Open Source Engineering Toolkit: KyberLib, hsh & Cryptographic Utilities",
+    "title": "Open Source PQC Toolkit: KyberLib, hsh & Crypto Utilities",
     "url": "https://bankingonquantum.com/toolkit/",
     "wordCount": 289
   },
@@ -238,7 +238,7 @@
     "description": "Vendor-neutral analysis of commercial post-quantum software vendors, orchestration platforms, and hardware providers.",
     "locale": "en-GB",
     "tags": [],
-    "title": "Independent Vendor Landscape: Discovery, PQC Libraries, HSMs & PKI",
+    "title": "Independent PQC Vendor Landscape: Libraries, HSMs & PKI",
     "url": "https://bankingonquantum.com/vendors/",
     "wordCount": 210
   }
