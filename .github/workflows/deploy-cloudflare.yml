@@ -1,13 +1,14 @@
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 # Deploys docs/ to Cloudflare (Workers static assets).
 # - pull request: validate the config with a dry run, no credentials.
-# - manual run on a branch: deploy a preview to workers.dev only.
+# - push to a feat/** branch (or a manual run off main): deploy a
+#   preview to workers.dev only.
 # - push to main: deploy production, serving bankingonquantum.com.
 name: Deploy Cloudflare
 
 on:
   push:
-    branches: [main]
+    branches: [main, "feat/**"]
   pull_request:
     branches: [main]
   workflow_dispatch:
