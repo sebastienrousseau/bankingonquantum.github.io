@@ -21,6 +21,8 @@ import urllib.request
 ENDPOINT = "https://api.indexnow.org/indexnow"
 KEY_FILE = re.compile(r"^([0-9a-f]{32})\.txt$")
 LOC = re.compile(r"<loc>([^<]+)</loc>")
+# Cloudflare's bot protection answers 403 to Python's default User-Agent.
+USER_AGENT = "bankingonquantum-deploy/1 (IndexNow submitter)"
 
 
 def find_key(out_dir):
@@ -47,7 +49,8 @@ def sitemap_urls(out_dir, site):
 def key_is_live(key_url, key, attempts=6):
     for attempt in range(attempts):
         try:
-            with urllib.request.urlopen(key_url, timeout=15) as resp:
+            req = urllib.request.Request(key_url, headers={"User-Agent": USER_AGENT})
+            with urllib.request.urlopen(req, timeout=15) as resp:
                 if resp.read().decode().strip() == key:
                     return True
         except urllib.error.URLError as err:
@@ -65,7 +68,10 @@ def submit(site, key, urls):
     }).encode()
     req = urllib.request.Request(
         ENDPOINT, data=body, method="POST",
-        headers={"Content-Type": "application/json; charset=utf-8"},
+        headers={
+            "Content-Type": "application/json; charset=utf-8",
+            "User-Agent": USER_AGENT,
+        },
     )
     try:
         with urllib.request.urlopen(req, timeout=30) as resp:
