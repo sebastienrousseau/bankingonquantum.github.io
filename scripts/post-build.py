@@ -71,6 +71,9 @@ Expires: 2027-10-30T23:59:59Z
 Policy: https://sebastienrousseau.com/about/#security
 Preferred-Languages: en
 """
+# IndexNow key (https://www.indexnow.org): public by design, served at
+# /<key>.txt so search engines can verify scripts/indexnow.py's submissions.
+INDEXNOW_KEY = "a4817d2f50ffb1747d57f56a9a33f39c"
 ROBOTS_META = re.compile(r'<meta name="robots" content="[^"]*">')
 CANONICAL = re.compile(r'<link rel="canonical" href="([^"]+)">')
 BARE_AMPERSAND = re.compile(r"&(?!(?:[a-zA-Z]+|#\d+|#x[0-9a-fA-F]+);)")
@@ -288,6 +291,7 @@ def post_build():
     write_llms_txt()
     write_robots()
     write_each("security.txt", SECURITY_TXT)
+    write_each(INDEXNOW_KEY + ".txt", INDEXNOW_KEY)
     for base_path in [OUTPUT_DIR, DOCS_DIR]:
         fix_output(base_path)
     write_each("CNAME", "bankingonquantum.com\n")

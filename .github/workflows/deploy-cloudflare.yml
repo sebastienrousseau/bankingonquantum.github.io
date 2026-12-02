@@ -3,7 +3,8 @@
 # - pull request: validate the config with a dry run, no credentials.
 # - push to a feat/** branch (or a manual run off main): deploy a
 #   preview to workers.dev only.
-# - push to main: deploy production, serving bankingonquantum.com.
+# - push to main: deploy production, serving bankingonquantum.com, then
+#   submit the sitemap's URLs to IndexNow (Bing, Yandex and others).
 name: Deploy Cloudflare
 
 on:
@@ -64,3 +65,7 @@ jobs:
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           wranglerVersion: ${{ env.WRANGLER_VERSION }}
           command: deploy --env=production
+
+      - name: Submit URLs to IndexNow
+        if: github.ref == 'refs/heads/main'
+        run: python3 scripts/indexnow.py docs https://bankingonquantum.com
