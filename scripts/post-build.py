@@ -89,6 +89,7 @@ SITE_NAME_SUFFIX = " | Banking On Quantum"
 # Long-form pages that Ahrefs and Google read as articles.
 ARTICLE_DIRS = ("made-with-ssg", "fintech", "scorecard", "banks/secure", "banks/comply", "banks/compute")
 FAQ_DIR = "faqs"
+AUTHOR_URLS = {"Sebastien Rousseau": "https://sebastienrousseau.com/"}
 PUBLISHER = {"@type": "Organization", "@id": BASE_URL + "/#organization", "name": "Banking On Quantum", "url": BASE_URL + "/"}
 FRONT_MATTER_LINE = re.compile(r'^(\w+): "(.*)"$', re.MULTILINE)
 LD_JSON = re.compile(r'(<script type="application/ld\+json">)(.*?)(</script>)', re.DOTALL)
@@ -171,7 +172,12 @@ def _fix_ld_node(node, page, url, content, in_graph):
         _fix_breadcrumbs(node)
     if node.get("@type") not in ("WebPage", "Article"):
         return
-    node["datePublished"], node["dateModified"] = page["published"], page["modified"]
+    # Google reads a bare date as invalid; give midnight UTC.
+    node["datePublished"] = page["published"] + "T00:00:00+00:00"
+    node["dateModified"] = page["modified"] + "T00:00:00+00:00"
+    author = node.get("author")
+    if isinstance(author, dict) and author.get("name") in AUTHOR_URLS:
+        author.setdefault("url", AUTHOR_URLS[author["name"]])
     if in_graph:
         return
     # The generator writes the /index.html URL and the title run into the description.

@@ -170,6 +170,8 @@ def run_regression_test(repo_path, cdn_manifest_path=None):
 
 LD_JSON_RE = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.DOTALL)
 ARTICLE_PAGES = ("made-with-ssg", "fintech", "scorecard", "banks/secure", "banks/comply", "banks/compute")
+# Google wants a full datetime with a time zone, not a bare date.
+ISO_DATETIME_RE = re.compile(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(Z|[+-]\d{2}:\d{2})")
 SITEMAP_LASTMOD_RE = re.compile(r"<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>")
 
 
@@ -189,8 +191,10 @@ def _expected_type(rel_dir):
 
 def _check_page_node(label, rel_dir, page, content):
     """The page node carries both dates, the canonical URL and the right type."""
-    errors = [f"{label}: structured data missing {key}" for key in ("datePublished", "dateModified")
-              if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(page.get(key, "")))]
+    errors = [f"{label}: structured data {key} missing or not a datetime with time zone" for key in ("datePublished", "dateModified")
+              if not ISO_DATETIME_RE.fullmatch(str(page.get(key, "")))]
+    if not str(page.get("author", {}).get("url", "")).startswith("https://"):
+        errors.append(f"{label}: structured data author has no url")
     if str(page.get("url", "")).endswith("index.html"):
         errors.append(f"{label}: structured data url is not canonical: {page['url']}")
     expected = _expected_type(rel_dir)
@@ -228,7 +232,7 @@ def check_seo(docs_dir):
             content = fp.read()
         errors += _check_page_schema(rel_dir, content)
         page = next((n for n in _ld_nodes(content) if "dateModified" in n), {})
-        if page and page["dateModified"] != sitemap[url]:
+        if page and not str(page["dateModified"]).startswith(sitemap[url]):
             errors.append(f"{rel_dir or '/'}: sitemap lastmod {sitemap[url]} != dateModified {page['dateModified']}")
     return errors
 
