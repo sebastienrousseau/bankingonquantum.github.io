@@ -1,6 +1,5 @@
-# RFC 9116 Coordinated Vulnerability Disclosure Metadata
+Canonical: https://bankingonquantum.com/.well-known/security.txt
 Contact: mailto:sebastian.rousseau@gmail.com
-Expires: 2027-12-31T00:00:00.000Z
-Preferred-Languages: en, fr
-Canonical: https://bankingonquantum.github.io/.well-known/security.txt
-Policy: https://github.com/sebastienrousseau/bankingonquantum.github.io/security/policy
+Expires: 2027-10-30T23:59:59Z
+Policy: https://sebastienrousseau.com/about/#security
+Preferred-Languages: en

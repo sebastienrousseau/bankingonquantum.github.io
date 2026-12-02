@@ -1,7 +1,7 @@
 ---
 name: "Banking On Quantum"
 short_name: "bankingonquantum"
-title: "Frequently Asked Questions: Quantum-Safe Banking & Regulation"
+title: "FAQs: Quantum-Safe Banking & PQC Regulation"
 description: "Accurate, practitioner-verified answers regarding post-quantum cryptography timelines, regulatory mandates, and financial algorithms."
 keywords: "PQC FAQs, quantum banking questions, DORA crypto agility FAQ, NIST FIPS 203 FAQ"
 author: "Sebastien Rousseau"
@@ -16,7 +16,7 @@ banner_alt: "Banking On Quantum"
 
 <div class="apple-faq-section">
 <div class="apple-faq-header">
-<h1 class="apple-faq-title">Questions? Answers.</h1>
+<h2 class="apple-faq-title">Questions? Answers.</h2>
 <button type="button" class="apple-faq-expand-btn" id="faqExpandAllBtn" aria-expanded="false">
 <span class="apple-faq-btn-text">Expand all</span>
 <svg class="apple-faq-expand-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>

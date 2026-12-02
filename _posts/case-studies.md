@@ -1,7 +1,7 @@
 ---
 name: "Banking On Quantum"
 short_name: "bankingonquantum"
-title: "Bank Programmes & Case Studies: Quantum Deployments in Practice"
+title: "Bank Quantum Programmes & Case Studies in Practice"
 description: "Public bank disclosures and research benchmarks across algorithmic trading, risk simulation, and optical quantum key distribution."
 keywords: "quantum banking case studies, HSBC quantum trading, JPMorgan QKD, bank CBOM, BIS Project Leap"
 author: "Sebastien Rousseau"
@@ -14,7 +14,7 @@ banner: "https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp"
 banner_alt: "Banking On Quantum — Dilution Refrigerator and Quantum Computing Infrastructure"
 ---
 
-# Bank Programmes & Case Studies
+## Bank Programmes & Case Studies
 
 Detailed examination of publicly disclosed tier-1 banking quantum initiatives and validated technical research benchmarks.
 

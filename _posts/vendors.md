@@ -1,7 +1,7 @@
 ---
 name: "Banking On Quantum"
 short_name: "bankingonquantum"
-title: "Independent Vendor Landscape: Discovery, PQC Libraries, HSMs & PKI"
+title: "Independent PQC Vendor Landscape: Libraries, HSMs & PKI"
 description: "Vendor-neutral analysis of commercial post-quantum software vendors, orchestration platforms, and hardware providers."
 keywords: "PQC vendors banking, SandboxAQ review, PQShield, QuSecure, IBM Quantum Safe, post-quantum market map"
 author: "Sebastien Rousseau"
@@ -14,7 +14,7 @@ banner: "https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp"
 banner_alt: "Banking On Quantum — Quantum Computing Infrastructure and Dilution Refrigerator"
 ---
 
-# Independent Vendor Landscape Map
+## Independent Vendor Landscape Map
 
 *Independence Disclosure: No vendor pays to appear on Banking On Quantum. All evaluations are based on independent architectural review, standards compliance, and production suitability.*
 

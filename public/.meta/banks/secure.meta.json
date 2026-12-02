@@ -3,7 +3,7 @@
   "banner": "https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp",
   "banner_alt": "Banking On Quantum — Quantum Computing Infrastructure and Dilution Refrigerator",
   "date": "2026-09-01",
-  "description": "Deep technical guide on executing a post-quantum cryptographic migration across banking networks.",
+  "description": "Six-stage PQC migration for banks: CBOM discovery, risk scoring, hybrid TLS 1.3 with ML-KEM-768, HSM upgrades and ML-DSA signatures for ISO 20022.",
   "keywords": "CBOM banking, post-quantum cryptography architecture, hybrid TLS 1.3, FIPS 203, FIPS 204",
   "language": "en-GB",
   "layout": "page",
@@ -12,6 +12,6 @@
   "permalink": "https://bankingonquantum.com/banks/secure/index.html",
   "reading_time": 1,
   "short_name": "bankingonquantum",
-  "title": "PQC Migration: Inventory, CBOM, Hybrid TLS & HSM Architecture",
+  "title": "PQC Migration: Inventory, CBOM, Hybrid TLS & HSMs",
   "word_count": 258
 }

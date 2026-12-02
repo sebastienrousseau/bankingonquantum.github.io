@@ -1,6 +1,17 @@
 {
   "pages_scanned": 28,
-  "total_issues": 0,
+  "total_issues": 1,
   "wcag_version": "2.2",
-  "pages": []
+  "pages": [
+    {
+      "path": "scorecard/index.html",
+      "issues": [
+        {
+          "criterion": "1.3.1",
+          "severity": "warning",
+          "message": "Heading hierarchy skips from h2 to h4"
+        }
+      ]
+    }
+  ]
 }

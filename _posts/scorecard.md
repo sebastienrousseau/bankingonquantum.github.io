@@ -1,7 +1,7 @@
 ---
 name: "Banking On Quantum"
 short_name: "bankingonquantum"
-title: "Post-Quantum Banking Resilience Index (PQ-BRI): Interactive Scorecard"
+title: "Post-Quantum Banking Resilience Index (PQ-BRI) Scorecard"
 description: "Interactive self-assessment evaluating financial institution quantum readiness across 6 core governance and cryptographic dimensions."
 keywords: "quantum banking resilience index, PQC scorecard, bank crypto assessment, quantum readiness calculator, HKMA benchmark"
 author: "Sebastien Rousseau"
@@ -14,7 +14,7 @@ banner: "https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp"
 banner_alt: "Banking On Quantum — Dilution Refrigerator and Quantum Computing Infrastructure"
 ---
 
-# Post-Quantum Banking Resilience Index (PQ-BRI)
+## Post-Quantum Banking Resilience Index (PQ-BRI)
 
 The **PQ-BRI** is an independent, 6-dimension evaluation framework designed for Chief Information Security Officers, Treasury CTOs, and Risk Committees to quantify institutional exposure to quantum cryptanalytic threats.
 

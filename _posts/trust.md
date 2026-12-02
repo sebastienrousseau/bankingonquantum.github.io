@@ -14,7 +14,7 @@ banner: "https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp"
 banner_alt: "Banking On Quantum — Dilution Refrigerator and Quantum Computing Infrastructure"
 ---
 
-# Security Posture, Provenance & Trust
+## Security Posture, Provenance & Trust
 
 Banking On Quantum is built on the principle that advice given to critical financial infrastructure must adhere to the highest standard of technical and cryptographic assurance.
 

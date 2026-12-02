@@ -81,3 +81,7 @@ typings/
 yarn-debug.log*
 yarn-error.log*
 yarn.lock
+
+# ssg build internals and unpublished .well-known stubs (see scripts/post-build.py)
+public/.ssg/
+public/.well-known/

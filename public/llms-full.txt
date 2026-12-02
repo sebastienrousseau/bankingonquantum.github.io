@@ -1,5 +1,5 @@
-# MySsgSite
+# Banking On Quantum
 
-> A site built with SSG
+> Prepare financial institutions for the post-quantum era with Post-Quantum Cryptography (PQC), Quantum Key Distribution (QKD), and quantum algorithms.
 
 Language: en-GB

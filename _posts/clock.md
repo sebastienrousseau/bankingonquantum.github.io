@@ -1,7 +1,7 @@
 ---
 name: "Banking On Quantum"
 short_name: "bankingonquantum"
-title: "The Quantum-Safe Deadline Tracker: Global Regulatory & Technology Clock"
+title: "Quantum-Safe Deadline Tracker: Global PQC Regulatory Clock"
 description: "Verified timeline of global post-quantum cryptographic deadlines, supervisory milestones, and hardware sunsets."
 keywords: "quantum migration deadlines, PQC timeline tracker, NIST CMVP sunset, US EO 14412, HKMA quantum index, G7 CEG roadmap"
 author: "Sebastien Rousseau"
@@ -14,7 +14,7 @@ banner: "https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp"
 banner_alt: "Banking On Quantum — Dilution Refrigerator and Quantum Computing Infrastructure"
 ---
 
-# The Quantum-Safe Deadline Tracker
+## The Quantum-Safe Deadline Tracker
 
 *Last verified: 1 September 2026 · Machine-readable feed: [JSON](/api/clock.json)*
 
@@ -44,7 +44,7 @@ A curated, verified timeline of international regulatory milestones, hardware st
 <div class="clock-card">
 <div class="clock-num">2030 / 2032</div>
 <div class="clock-label">G7 CEG Transition Window</div>
-<div class="clock-sub">Critical Financial Systems · 13 Jan 2026 Roadmap</div>
+<div class="clock-sub">Critical Financial Systems · 12 Jan 2026 Roadmap</div>
 </div>
 </div>
 
@@ -70,11 +70,11 @@ A curated, verified timeline of international regulatory milestones, hardware st
 <td><a href="https://www.boi.org.il" target="_blank" rel="noopener noreferrer">Bank of Israel Directive ↗</a></td>
 </tr>
 <tr>
-<td><strong>13 Jan 2026</strong></td>
+<td><strong>12 Jan 2026</strong></td>
 <td>G7 Nations</td>
 <td>G7 Cyber Expert Group Roadmap: 2030–2032 critical financial systems transition window</td>
 <td>International Supervisory Guidance</td>
-<td><a href="https://home.treasury.gov/news/press-releases/jy2813" target="_blank" rel="noopener noreferrer">G7 CEG Statement ↗</a></td>
+<td><a href="https://home.treasury.gov/news/press-releases/sb0355" target="_blank" rel="noopener noreferrer">G7 CEG Statement ↗</a></td>
 </tr>
 <tr>
 <td><strong>Jul 2026</strong></td>
@@ -88,7 +88,7 @@ A curated, verified timeline of international regulatory milestones, hardware st
 <td>United States / Global</td>
 <td>NIST FIPS 140-2 modules moved to Historical List</td>
 <td>Binding Technical Standard</td>
-<td><a href="https://csrc.nist.gov/projects/cryptographic-module-validation-program/fips-140-2-transition" target="_blank" rel="noopener noreferrer">NIST CMVP Notice ↗</a></td>
+<td><a href="https://csrc.nist.gov/projects/fips-140-3-transition-effort" target="_blank" rel="noopener noreferrer">NIST CMVP Notice ↗</a></td>
 </tr>
 <tr>
 <td><strong>31 Dec 2026</strong></td>
@@ -102,7 +102,7 @@ A curated, verified timeline of international regulatory milestones, hardware st
 <td>United Kingdom</td>
 <td>Cryptographic asset discovery and CBOM completion milestone</td>
 <td>National Cyber Strategy Milestone</td>
-<td><a href="https://www.ncsc.gov.uk/whitepaper/next-generation-cryptography-quantum-readiness" target="_blank" rel="noopener noreferrer">NCSC Quantum Readiness Whitepaper ↗</a></td>
+<td><a href="https://www.ncsc.gov.uk/guidance/pqc-migration-timelines" target="_blank" rel="noopener noreferrer">NCSC PQC Migration Timelines ↗</a></td>
 </tr>
 <tr>
 <td><strong>31 Dec 2029</strong></td>
@@ -116,14 +116,14 @@ A curated, verified timeline of international regulatory milestones, hardware st
 <td>United States</td>
 <td>Executive Order 14412: High-Value Assets (HVAs) key establishment migrated to PQC</td>
 <td>Executive Order (Presidential Directive)</td>
-<td><a href="https://www.whitehouse.gov/briefing-room/presidential-actions/" target="_blank" rel="noopener noreferrer">White House Executive Order 14412 ↗</a></td>
+<td><a href="https://www.whitehouse.gov/presidential-actions/2026/06/securing-the-nation-against-advanced-cryptographic-attacks/" target="_blank" rel="noopener noreferrer">White House Executive Order 14412 ↗</a></td>
 </tr>
 <tr>
 <td><strong>31 Dec 2030</strong></td>
 <td>United States</td>
 <td>Federal contractor systems processing covered financial data must implement FIPS PQC</td>
 <td>Federal Acquisition Rule / EO</td>
-<td><a href="https://www.whitehouse.gov/omb/management/" target="_blank" rel="noopener noreferrer">OMB Guidance ↗</a></td>
+<td><a href="https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf" target="_blank" rel="noopener noreferrer">OMB Guidance ↗</a></td>
 </tr>
 <tr>
 <td><strong>31 Dec 2030</strong></td>
@@ -137,7 +137,7 @@ A curated, verified timeline of international regulatory milestones, hardware st
 <td>United States</td>
 <td>Executive Order 14412: High-Value Assets digital signature migration complete</td>
 <td>Executive Order (Presidential Directive)</td>
-<td><a href="https://www.whitehouse.gov/omb/management/" target="_blank" rel="noopener noreferrer">OMB M-26-15 ↗</a></td>
+<td><a href="https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf" target="_blank" rel="noopener noreferrer">OMB M-26-15 ↗</a></td>
 </tr>
 <tr>
 <td><strong>31 Dec 2031</strong></td>
@@ -151,7 +151,7 @@ A curated, verified timeline of international regulatory milestones, hardware st
 <td>Global / G7</td>
 <td>Full deprecation horizon for legacy asymmetric algorithms (RSA/ECC) across financial services</td>
 <td>G7 CEG / NCSC Horizon</td>
-<td><a href="https://home.treasury.gov/news/press-releases/jy2813" target="_blank" rel="noopener noreferrer">US Treasury & BoE Joint Statement ↗</a></td>
+<td><a href="https://home.treasury.gov/news/press-releases/sb0355" target="_blank" rel="noopener noreferrer">US Treasury & BoE Joint Statement ↗</a></td>
 </tr>
 </tbody>
 </table>

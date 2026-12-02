@@ -1,7 +1,7 @@
 ---
 name: "Banking On Quantum"
 short_name: "bankingonquantum"
-title: "Board & Risk Committee Briefing: Fiduciary Oversight in the Quantum Era"
+title: "Board & Risk Committee Briefing on Quantum Risk"
 description: "Boardroom-level guidance for Non-Executive Directors, Chief Risk Officers, and Audit Committees on quantum cryptographic exposure."
 keywords: "quantum risk board briefing, CRO quantum governance, fiduciary post-quantum risk, audit committee PQC"
 author: "Sebastien Rousseau"
@@ -14,7 +14,7 @@ banner: "https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp"
 banner_alt: "Banking On Quantum — Quantum Computing Infrastructure and Dilution Refrigerator"
 ---
 
-# Board & Risk Committee Briefing
+## Board & Risk Committee Briefing
 
 For Non-Executive Directors, Audit Chairs, and Chief Risk Officers, quantum computing represents a dual fiduciary challenge: understanding long-term technology risk without being misled by sensationalist vendor marketing.
 

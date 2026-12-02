@@ -14,7 +14,7 @@ banner: "https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp"
 banner_alt: "Banking On Quantum — Quantum Computing Infrastructure and Dilution Refrigerator"
 ---
 
-# Built with Static Site Generator (SSG) & Kinetic Theme
+## Built with Static Site Generator (SSG) & Kinetic Theme
 
 Banking On Quantum is natively compiled with [Static Site Generator (SSG)](https://github.com/sebastienrousseau/static-site-generator) using the **Kinetic** marketing theme.
 
