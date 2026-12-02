@@ -3,11 +3,17 @@
 """Submit every sitemap URL to IndexNow after a production deploy.
 
 Usage: indexnow.py <output-dir> <site-url>
+       indexnow.py --check <preview-url> <output-dir> <site-url>
 
 The key is the one file in <output-dir> named <32 hex>.txt whose content
 is its own name, written by post-build.py. The script first checks that
 the live site serves that file, because search engines verify the key
 against it, then posts the sitemap's URLs to api.indexnow.org.
+
+--check submits nothing. Run after a preview deploy, it proves from the
+same runner that production will use: the preview serves the key file,
+<site-url> answers this script's requests (not a bot-protection 403),
+and the sitemap yields a payload for <site-url>.
 """
 
 import json
@@ -80,10 +86,28 @@ def submit(site, key, urls):
         return err.code
 
 
-def main(argv):
-    if len(argv) != 3:
-        sys.exit(__doc__)
-    out_dir, site = argv[1], argv[2].rstrip("/")
+def fetch_status(url):
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    try:
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            return resp.status
+    except urllib.error.HTTPError as err:
+        return err.code
+
+
+def check(preview, out_dir, site):
+    key = find_key(out_dir)
+    urls = sitemap_urls(out_dir, site)
+    if not key_is_live(f"{preview}/{key}.txt", key):
+        sys.exit("indexnow: the preview does not serve the key file")
+    code = fetch_status(f"{site}/robots.txt")
+    print(f"indexnow: {site}/robots.txt answered HTTP {code}")
+    if code != 200:
+        sys.exit("indexnow: the site blocks this script's requests")
+    print(f"indexnow: check passed; would submit {len(urls)} URLs")
+
+
+def run(out_dir, site):
     key = find_key(out_dir)
     urls = sitemap_urls(out_dir, site)
     if not key_is_live(f"{site}/{key}.txt", key):
@@ -92,6 +116,15 @@ def main(argv):
     print(f"indexnow: submitted {len(urls)} URLs, HTTP {code}")
     if code not in (200, 202):
         sys.exit(1)
+
+
+def main(argv):
+    if len(argv) == 5 and argv[1] == "--check":
+        check(argv[2].rstrip("/"), argv[3], argv[4].rstrip("/"))
+    elif len(argv) == 3:
+        run(argv[1], argv[2].rstrip("/"))
+    else:
+        sys.exit(__doc__)
 
 
 if __name__ == "__main__":

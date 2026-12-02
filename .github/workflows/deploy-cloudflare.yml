@@ -2,7 +2,8 @@
 # Deploys docs/ to Cloudflare (Workers static assets).
 # - pull request: validate the config with a dry run, no credentials.
 # - push to a feat/** branch (or a manual run off main): deploy a
-#   preview to workers.dev only.
+#   preview to workers.dev only, then check from the runner that the
+#   IndexNow step production runs would succeed.
 # - push to main: deploy production, serving bankingonquantum.com, then
 #   submit the sitemap's URLs to IndexNow (Bing, Yandex and others).
 name: Deploy Cloudflare
@@ -56,6 +57,13 @@ jobs:
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           wranglerVersion: ${{ env.WRANGLER_VERSION }}
           command: deploy --env=""
+
+      - name: Check IndexNow from this runner (submits nothing)
+        if: github.ref != 'refs/heads/main'
+        run: >-
+          python3 scripts/indexnow.py --check
+          https://bankingonquantum-preview.team-rousseau-account.workers.dev
+          docs https://bankingonquantum.com
 
       - name: Deploy production
         if: github.ref == 'refs/heads/main'
