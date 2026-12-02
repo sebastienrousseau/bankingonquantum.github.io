@@ -5,8 +5,11 @@
 {
   "name": "bankingonquantum-preview",
   "compatibility_date": "2026-12-01",
+  "main": "worker/notFound.js",
   "assets": {
     "directory": "./docs",
+    "binding": "ASSETS",
+    "run_worker_first": ["/404", "/404/"],
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page"
   },
