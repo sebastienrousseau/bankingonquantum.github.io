@@ -157,7 +157,11 @@ def fix_page_urls(content):
     if canonical:
         url = canonical.group(1)
         content = content.replace('<meta property="og:url" content="">', f'<meta property="og:url" content="{url}">')
-        content = content.replace('<link rel="alternate" href="" hreflang="en" />', f'<link rel="alternate" href="{url}" hreflang="en" />')
+        content = content.replace(
+            '<link rel="alternate" href="" hreflang="en" />',
+            f'<link rel="alternate" href="{url}" hreflang="en" />'
+            f'<link rel="alternate" href="{url}" hreflang="x-default" />',
+        )
     return content
 
 
