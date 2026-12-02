@@ -40,3 +40,11 @@ Quantum Approximate Optimization Algorithms solve NP-hard financial optimization
 <p class="text-muted mb-3">Our team evaluates quantum readiness for capital markets and algorithmic trading desks.</p>
 <a href="/contact/index.html" class="btn-primary-quantum">Request Treasury Briefing →</a>
 </div>
+
+## Related Pillars
+
+<ul>
+<li><a href="/banks/secure/index.html">PQC Migration: Inventory, CBOM, Hybrid TLS &amp; HSMs</a></li>
+<li><a href="/banks/comply/index.html">Global Post-Quantum Regulatory Matrix</a></li>
+<li><a href="/banks/index.html">Banks &amp; Financial Market Infrastructures</a></li>
+</ul>
