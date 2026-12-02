@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
-  <loc>http://127.0.0.1:8000/404/</loc>
+  <loc>https://bankingonquantum.com/404/</loc>
   <news:news>
     <news:publication>
       <news:name>The Banking On Quantum Team</news:name>
@@ -14,7 +14,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/about/</loc>
+  <loc>https://bankingonquantum.com/about/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -26,7 +26,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/accessibility/</loc>
+  <loc>https://bankingonquantum.com/accessibility/</loc>
   <news:news>
     <news:publication>
       <news:name>The Banking On Quantum Team</news:name>
@@ -38,7 +38,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/banks/</loc>
+  <loc>https://bankingonquantum.com/banks/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -50,7 +50,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/banks/comply/</loc>
+  <loc>https://bankingonquantum.com/banks/comply/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -62,7 +62,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/banks/compute/</loc>
+  <loc>https://bankingonquantum.com/banks/compute/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -74,7 +74,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/banks/secure/</loc>
+  <loc>https://bankingonquantum.com/banks/secure/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -86,7 +86,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/boards/</loc>
+  <loc>https://bankingonquantum.com/boards/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -98,7 +98,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/case-studies/</loc>
+  <loc>https://bankingonquantum.com/case-studies/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -110,7 +110,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/clock/</loc>
+  <loc>https://bankingonquantum.com/clock/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -122,7 +122,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/contact/</loc>
+  <loc>https://bankingonquantum.com/contact/</loc>
   <news:news>
     <news:publication>
       <news:name>The Banking On Quantum Team</news:name>
@@ -134,7 +134,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/faqs/</loc>
+  <loc>https://bankingonquantum.com/faqs/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -146,7 +146,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/fintech/</loc>
+  <loc>https://bankingonquantum.com/fintech/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -158,7 +158,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/made-with-ssg/</loc>
+  <loc>https://bankingonquantum.com/made-with-ssg/</loc>
   <news:news>
     <news:publication>
       <news:name>The Banking On Quantum Team</news:name>
@@ -170,7 +170,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/newsletter/</loc>
+  <loc>https://bankingonquantum.com/newsletter/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -182,7 +182,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/platform/</loc>
+  <loc>https://bankingonquantum.com/platform/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -193,7 +193,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/pricing/</loc>
+  <loc>https://bankingonquantum.com/pricing/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -204,7 +204,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/privacy/</loc>
+  <loc>https://bankingonquantum.com/privacy/</loc>
   <news:news>
     <news:publication>
       <news:name>The Banking On Quantum Team</news:name>
@@ -216,7 +216,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/research/</loc>
+  <loc>https://bankingonquantum.com/research/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -228,7 +228,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/scorecard/</loc>
+  <loc>https://bankingonquantum.com/scorecard/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -240,7 +240,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/services/</loc>
+  <loc>https://bankingonquantum.com/services/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -252,7 +252,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/solutions/</loc>
+  <loc>https://bankingonquantum.com/solutions/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -263,7 +263,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/terms/</loc>
+  <loc>https://bankingonquantum.com/terms/</loc>
   <news:news>
     <news:publication>
       <news:name>The Banking On Quantum Team</news:name>
@@ -275,7 +275,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/thanks/</loc>
+  <loc>https://bankingonquantum.com/thanks/</loc>
   <news:news>
     <news:publication>
       <news:name>The Banking On Quantum Team</news:name>
@@ -287,7 +287,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/toolkit/</loc>
+  <loc>https://bankingonquantum.com/toolkit/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -299,7 +299,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/trust/</loc>
+  <loc>https://bankingonquantum.com/trust/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>
@@ -311,7 +311,7 @@
   </news:news>
 </url>
 <url>
-  <loc>http://127.0.0.1:8000/vendors/</loc>
+  <loc>https://bankingonquantum.com/vendors/</loc>
   <news:news>
     <news:publication>
       <news:name>Sebastien Rousseau</news:name>

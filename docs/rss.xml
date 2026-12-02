@@ -4,247 +4,247 @@
     <title>Post-Quantum Cryptography for Banks &amp; Payments</title>
     <link>https://bankingonquantum.com/</link>
     <description>Independent research, a board-ready readiness index, and open-source cryptography for banks and payment networks preparing for the post-quantum era.</description>
-    <atom:link href="http://127.0.0.1:8000/rss.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://bankingonquantum.com/rss.xml" rel="self" type="application/rss+xml"/>
     <language>en</language>
     <item>
       <title>About Sebastien Rousseau & Banking On Quantum</title>
-      <link>http://127.0.0.1:8000/about/</link>
+      <link>https://bankingonquantum.com/about/</link>
       <description>Background, credentials, and 19-year engineering history of Sebastien Rousseau in production financial cryptography.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/about/</guid>
+      <guid isPermaLink="true">https://bankingonquantum.com/about/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
       <title>Accessibility Statement | Banking On Quantum</title>
-      <link>http://127.0.0.1:8000/accessibility/</link>
+      <link>https://bankingonquantum.com/accessibility/</link>
       <description>Accessibility conformance standards for Banking On Quantum, adhering to WCAG 2.2 Level AAA standards.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/accessibility/</guid>
+      <guid isPermaLink="true">https://bankingonquantum.com/accessibility/</guid>
       <pubDate></pubDate>
       <author>The Banking On Quantum Team</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
       <title>Bank Programmes & Case Studies: Quantum Deployments in Practice</title>
-      <link>http://127.0.0.1:8000/case-studies/</link>
+      <link>https://bankingonquantum.com/case-studies/</link>
       <description>Public bank disclosures and research benchmarks across algorithmic trading, risk simulation, and optical quantum key distribution.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/case-studies/</guid>
+      <guid isPermaLink="true">https://bankingonquantum.com/case-studies/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
       <title>Banks & Payment Infrastructures: The Quantum Architecture Blueprint</title>
-      <link>http://127.0.0.1:8000/banks/</link>
+      <link>https://bankingonquantum.com/banks/</link>
       <description>End-to-end PQC migration blueprint for core banking ledgers, SWIFT MT/MX rails, hybrid TLS tunnels, and hardware security modules.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/banks/</guid>
+      <guid isPermaLink="true">https://bankingonquantum.com/banks/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
       <title>Banks & Payment Infrastructures</title>
-      <link>http://127.0.0.1:8000/platform/</link>
+      <link>https://bankingonquantum.com/platform/</link>
       <description>Redirecting to Banks &amp; Payment Infrastructures...</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/platform/</guid>
+      <guid isPermaLink="true">https://bankingonquantum.com/platform/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
       <title>Banks & Payment Infrastructures</title>
-      <link>http://127.0.0.1:8000/solutions/</link>
+      <link>https://bankingonquantum.com/solutions/</link>
       <description>Redirecting to Banks &amp; Payment Infrastructures...</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/solutions/</guid>
+      <guid isPermaLink="true">https://bankingonquantum.com/solutions/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
       <title>Board & Risk Committee Briefing: Fiduciary Oversight in the Quantum Era</title>
-      <link>http://127.0.0.1:8000/boards/</link>
+      <link>https://bankingonquantum.com/boards/</link>
       <description>Boardroom-level guidance for Non-Executive Directors, Chief Risk Officers, and Audit Committees on quantum cryptographic exposure.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/boards/</guid>
+      <guid isPermaLink="true">https://bankingonquantum.com/boards/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
       <title>Fintech & Scale-ups: PQC for Third-Party Bank Due Diligence</title>
-      <link>http://127.0.0.1:8000/fintech/</link>
+      <link>https://bankingonquantum.com/fintech/</link>
       <description>How fintechs, payment processors, and scale-ups prepare for Tier-1 bank cryptographic security audits and DORA vendor compliance.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/fintech/</guid>
+      <guid isPermaLink="true">https://bankingonquantum.com/fintech/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
       <title>Frequently Asked Questions: Quantum-Safe Banking & Regulation</title>
-      <link>http://127.0.0.1:8000/faqs/</link>
+      <link>https://bankingonquantum.com/faqs/</link>
       <description>Accurate, practitioner-verified answers regarding post-quantum cryptography timelines, regulatory mandates, and financial algorithms.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/faqs/</guid>
+      <guid isPermaLink="true">https://bankingonquantum.com/faqs/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
       <title>Get in Touch | Banking On Quantum</title>
-      <link>http://127.0.0.1:8000/contact/</link>
+      <link>https://bankingonquantum.com/contact/</link>
       <description>Contact the Banking On Quantum team for PQC readiness assessments, keynote speaking, and quantum algorithmic advisory.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/contact/</guid>
+      <guid isPermaLink="true">https://bankingonquantum.com/contact/</guid>
       <pubDate></pubDate>
       <author>The Banking On Quantum Team</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
       <title>Global PQC Regulatory Matrix: G7, US, EU, UK, Singapore & Israel</title>
-      <link>http://127.0.0.1:8000/banks/comply/</link>
+      <link>https://bankingonquantum.com/banks/comply/</link>
       <description>Comprehensive, regulator-by-regulator mapping of post-quantum cryptographic mandates, discovery expectations, and compliance deadlines.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/banks/comply/</guid>
+      <guid isPermaLink="true">https://bankingonquantum.com/banks/comply/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
       <title>Independent Vendor Landscape: Discovery, PQC Libraries, HSMs & PKI</title>
-      <link>http://127.0.0.1:8000/vendors/</link>
+      <link>https://bankingonquantum.com/vendors/</link>
       <description>Vendor-neutral analysis of commercial post-quantum software vendors, orchestration platforms, and hardware providers.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/vendors/</guid>
+      <guid isPermaLink="true">https://bankingonquantum.com/vendors/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
       <title>Made with Static Site Generator (SSG) | Banking On Quantum</title>
-      <link>http://127.0.0.1:8000/made-with-ssg/</link>
+      <link>https://bankingonquantum.com/made-with-ssg/</link>
       <description>Learn how Banking On Quantum is built with Static Site Generator (SSG) for high performance and WCAG 2.2 AAA accessibility.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/made-with-ssg/</guid>
+      <guid isPermaLink="true">https://bankingonquantum.com/made-with-ssg/</guid>
       <pubDate></pubDate>
       <author>The Banking On Quantum Team</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
       <title>Open Source Engineering Toolkit: KyberLib, hsh & Cryptographic Utilities</title>
-      <link>http://127.0.0.1:8000/toolkit/</link>
+      <link>https://bankingonquantum.com/toolkit/</link>
       <description>Production-grade, zero-allocation Rust libraries for post-quantum key encapsulation, secure password hashing, and financial messaging.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/toolkit/</guid>
+      <guid isPermaLink="true">https://bankingonquantum.com/toolkit/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
       <title>PQC Migration: Inventory, CBOM, Hybrid TLS & HSM Architecture</title>
-      <link>http://127.0.0.1:8000/banks/secure/</link>
+      <link>https://bankingonquantum.com/banks/secure/</link>
       <description>Deep technical guide on executing a post-quantum cryptographic migration across banking networks.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/banks/secure/</guid>
+      <guid isPermaLink="true">https://bankingonquantum.com/banks/secure/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
       <title>Page Not Found | Banking On Quantum</title>
-      <link>http://127.0.0.1:8000/404/</link>
+      <link>https://bankingonquantum.com/404/</link>
       <description>The page you are looking for does not exist or has been moved.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/404/</guid>
+      <guid isPermaLink="true">https://bankingonquantum.com/404/</guid>
       <pubDate></pubDate>
       <author>The Banking On Quantum Team</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
       <title>Post-Quantum Banking Resilience Index (PQ-BRI): Interactive Scorecard</title>
-      <link>http://127.0.0.1:8000/scorecard/</link>
+      <link>https://bankingonquantum.com/scorecard/</link>
       <description>Interactive self-assessment evaluating financial institution quantum readiness across 6 core governance and cryptographic dimensions.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/scorecard/</guid>
+      <guid isPermaLink="true">https://bankingonquantum.com/scorecard/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
       <title>Privacy Policy | Banking On Quantum</title>
-      <link>http://127.0.0.1:8000/privacy/</link>
+      <link>https://bankingonquantum.com/privacy/</link>
       <description>Privacy policy and data governance practices for Banking On Quantum.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/privacy/</guid>
+      <guid isPermaLink="true">https://bankingonquantum.com/privacy/</guid>
       <pubDate></pubDate>
       <author>The Banking On Quantum Team</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
       <title>Quantum Algorithms in Finance: Derivative Pricing, Risk & Optimization</title>
-      <link>http://127.0.0.1:8000/banks/compute/</link>
+      <link>https://bankingonquantum.com/banks/compute/</link>
       <description>Honest state of play on quantum computational finance: Monte Carlo acceleration, QAOA portfolio balancing, and HSBC/IBM benchmarks.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/banks/compute/</guid>
+      <guid isPermaLink="true">https://bankingonquantum.com/banks/compute/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
       <title>Research & Technical Essays: Quantum-Safe Banking Architecture</title>
-      <link>http://127.0.0.1:8000/research/</link>
+      <link>https://bankingonquantum.com/research/</link>
       <description>Sigstore-signed technical research essays, architectural breakdowns, and supervisory analysis for financial practitioners.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/research/</guid>
+      <guid isPermaLink="true">https://bankingonquantum.com/research/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
       <title>Security Posture, Cryptographic Trust & Provenance</title>
-      <link>http://127.0.0.1:8000/trust/</link>
+      <link>https://bankingonquantum.com/trust/</link>
       <description>Security commitments, Sigstore provenance signatures, zero external analytics, and vendor neutrality standards.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/trust/</guid>
+      <guid isPermaLink="true">https://bankingonquantum.com/trust/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
       <title>Technical Advisory & Capabilities</title>
-      <link>http://127.0.0.1:8000/pricing/</link>
+      <link>https://bankingonquantum.com/pricing/</link>
       <description>Redirecting to Technical Advisory...</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/pricing/</guid>
+      <guid isPermaLink="true">https://bankingonquantum.com/pricing/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
       <title>Technical Advisory & Cryptographic Engineering Capabilities</title>
-      <link>http://127.0.0.1:8000/services/</link>
+      <link>https://bankingonquantum.com/services/</link>
       <description>Practitioner-led cryptographic review, CBOM discovery, and post-quantum migration architecture for financial institutions.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/services/</guid>
+      <guid isPermaLink="true">https://bankingonquantum.com/services/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
       <title>Terms of Use | Banking On Quantum</title>
-      <link>http://127.0.0.1:8000/terms/</link>
+      <link>https://bankingonquantum.com/terms/</link>
       <description>Terms of service and usage conditions for Banking On Quantum.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/terms/</guid>
+      <guid isPermaLink="true">https://bankingonquantum.com/terms/</guid>
       <pubDate></pubDate>
       <author>The Banking On Quantum Team</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
       <title>Thank You | Banking On Quantum</title>
-      <link>http://127.0.0.1:8000/thanks/</link>
+      <link>https://bankingonquantum.com/thanks/</link>
       <description>Thank you for reaching out to Banking On Quantum.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/thanks/</guid>
+      <guid isPermaLink="true">https://bankingonquantum.com/thanks/</guid>
       <pubDate></pubDate>
       <author>The Banking On Quantum Team</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
       <title>The Quantum-Safe Briefing: Monthly Intelligence for Financial Leaders</title>
-      <link>http://127.0.0.1:8000/newsletter/</link>
+      <link>https://bankingonquantum.com/newsletter/</link>
       <description>Monthly executive newsletter delivering regulator-accurate analysis, migration benchmarks, and cryptographic engineering updates.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/newsletter/</guid>
+      <guid isPermaLink="true">https://bankingonquantum.com/newsletter/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>
     </item>
     <item>
       <title>The Quantum-Safe Deadline Tracker: Global Regulatory & Technology Clock</title>
-      <link>http://127.0.0.1:8000/clock/</link>
+      <link>https://bankingonquantum.com/clock/</link>
       <description>Verified timeline of global post-quantum cryptographic deadlines, supervisory milestones, and hardware sunsets.</description>
-      <guid isPermaLink="true">http://127.0.0.1:8000/clock/</guid>
+      <guid isPermaLink="true">https://bankingonquantum.com/clock/</guid>
       <pubDate></pubDate>
       <author>Sebastien Rousseau</author>
       <enclosure url="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" type="image/webp" length="0"/>

@@ -5,7 +5,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "About Sebastien Rousseau & Banking On Quantum",
-    "url": "http://127.0.0.1:8000/about/",
+    "url": "https://bankingonquantum.com/about/",
     "wordCount": 244
   },
   {
@@ -14,7 +14,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Accessibility Statement | Banking On Quantum",
-    "url": "http://127.0.0.1:8000/accessibility/",
+    "url": "https://bankingonquantum.com/accessibility/",
     "wordCount": 84
   },
   {
@@ -23,7 +23,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Banks & Payment Infrastructures: The Quantum Architecture Blueprint",
-    "url": "http://127.0.0.1:8000/banks/",
+    "url": "https://bankingonquantum.com/banks/",
     "wordCount": 329
   },
   {
@@ -32,7 +32,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Global PQC Regulatory Matrix: G7, US, EU, UK, Singapore & Israel",
-    "url": "http://127.0.0.1:8000/banks/comply/",
+    "url": "https://bankingonquantum.com/banks/comply/",
     "wordCount": 339
   },
   {
@@ -41,7 +41,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Quantum Algorithms in Finance: Derivative Pricing, Risk & Optimization",
-    "url": "http://127.0.0.1:8000/banks/compute/",
+    "url": "https://bankingonquantum.com/banks/compute/",
     "wordCount": 227
   },
   {
@@ -50,7 +50,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "PQC Migration: Inventory, CBOM, Hybrid TLS & HSM Architecture",
-    "url": "http://127.0.0.1:8000/banks/secure/",
+    "url": "https://bankingonquantum.com/banks/secure/",
     "wordCount": 258
   },
   {
@@ -59,7 +59,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Board & Risk Committee Briefing: Fiduciary Oversight in the Quantum Era",
-    "url": "http://127.0.0.1:8000/boards/",
+    "url": "https://bankingonquantum.com/boards/",
     "wordCount": 311
   },
   {
@@ -68,7 +68,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Bank Programmes & Case Studies: Quantum Deployments in Practice",
-    "url": "http://127.0.0.1:8000/case-studies/",
+    "url": "https://bankingonquantum.com/case-studies/",
     "wordCount": 259
   },
   {
@@ -77,7 +77,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "The Quantum-Safe Deadline Tracker: Global Regulatory & Technology Clock",
-    "url": "http://127.0.0.1:8000/clock/",
+    "url": "https://bankingonquantum.com/clock/",
     "wordCount": 530
   },
   {
@@ -86,7 +86,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Get in Touch | Banking On Quantum",
-    "url": "http://127.0.0.1:8000/contact/",
+    "url": "https://bankingonquantum.com/contact/",
     "wordCount": 167
   },
   {
@@ -95,7 +95,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Frequently Asked Questions: Quantum-Safe Banking & Regulation",
-    "url": "http://127.0.0.1:8000/faqs/",
+    "url": "https://bankingonquantum.com/faqs/",
     "wordCount": 649
   },
   {
@@ -104,7 +104,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Fintech & Scale-ups: PQC for Third-Party Bank Due Diligence",
-    "url": "http://127.0.0.1:8000/fintech/",
+    "url": "https://bankingonquantum.com/fintech/",
     "wordCount": 239
   },
   {
@@ -113,7 +113,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Post-Quantum Cryptography for Banks & Payments",
-    "url": "http://127.0.0.1:8000/index.html",
+    "url": "https://bankingonquantum.com/index.html",
     "wordCount": 2850
   },
   {
@@ -122,7 +122,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Made with Static Site Generator (SSG) | Banking On Quantum",
-    "url": "http://127.0.0.1:8000/made-with-ssg/",
+    "url": "https://bankingonquantum.com/made-with-ssg/",
     "wordCount": 79
   },
   {
@@ -131,7 +131,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "The Quantum-Safe Briefing: Monthly Intelligence for Financial Leaders",
-    "url": "http://127.0.0.1:8000/newsletter/",
+    "url": "https://bankingonquantum.com/newsletter/",
     "wordCount": 124
   },
   {
@@ -140,7 +140,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Banks & Payment Infrastructures",
-    "url": "http://127.0.0.1:8000/platform/",
+    "url": "https://bankingonquantum.com/platform/",
     "wordCount": 11
   },
   {
@@ -149,7 +149,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Technical Advisory & Capabilities",
-    "url": "http://127.0.0.1:8000/pricing/",
+    "url": "https://bankingonquantum.com/pricing/",
     "wordCount": 9
   },
   {
@@ -158,7 +158,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Privacy Policy | Banking On Quantum",
-    "url": "http://127.0.0.1:8000/privacy/",
+    "url": "https://bankingonquantum.com/privacy/",
     "wordCount": 65
   },
   {
@@ -167,7 +167,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Research & Technical Essays: Quantum-Safe Banking Architecture",
-    "url": "http://127.0.0.1:8000/research/",
+    "url": "https://bankingonquantum.com/research/",
     "wordCount": 426
   },
   {
@@ -176,7 +176,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Post-Quantum Banking Resilience Index (PQ-BRI): Interactive Scorecard",
-    "url": "http://127.0.0.1:8000/scorecard/",
+    "url": "https://bankingonquantum.com/scorecard/",
     "wordCount": 410
   },
   {
@@ -185,7 +185,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Technical Advisory & Cryptographic Engineering Capabilities",
-    "url": "http://127.0.0.1:8000/services/",
+    "url": "https://bankingonquantum.com/services/",
     "wordCount": 231
   },
   {
@@ -194,7 +194,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Banks & Payment Infrastructures",
-    "url": "http://127.0.0.1:8000/solutions/",
+    "url": "https://bankingonquantum.com/solutions/",
     "wordCount": 11
   },
   {
@@ -203,7 +203,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Terms of Use | Banking On Quantum",
-    "url": "http://127.0.0.1:8000/terms/",
+    "url": "https://bankingonquantum.com/terms/",
     "wordCount": 64
   },
   {
@@ -212,7 +212,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Thank You | Banking On Quantum",
-    "url": "http://127.0.0.1:8000/thanks/",
+    "url": "https://bankingonquantum.com/thanks/",
     "wordCount": 26
   },
   {
@@ -221,7 +221,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Open Source Engineering Toolkit: KyberLib, hsh & Cryptographic Utilities",
-    "url": "http://127.0.0.1:8000/toolkit/",
+    "url": "https://bankingonquantum.com/toolkit/",
     "wordCount": 289
   },
   {
@@ -230,7 +230,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Security Posture, Cryptographic Trust & Provenance",
-    "url": "http://127.0.0.1:8000/trust/",
+    "url": "https://bankingonquantum.com/trust/",
     "wordCount": 223
   },
   {
@@ -239,7 +239,7 @@
     "locale": "en-GB",
     "tags": [],
     "title": "Independent Vendor Landscape: Discovery, PQC Libraries, HSMs & PKI",
-    "url": "http://127.0.0.1:8000/vendors/",
+    "url": "https://bankingonquantum.com/vendors/",
     "wordCount": 210
   }
 ]

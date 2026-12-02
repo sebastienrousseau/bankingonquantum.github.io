@@ -1,6 +1,6 @@
 {
-  "feed_url": "http://127.0.0.1:8000/feed.json",
-  "home_page_url": "http://127.0.0.1:8000/",
+  "feed_url": "https://bankingonquantum.com/feed.json",
+  "home_page_url": "https://bankingonquantum.com/",
   "items": [
     {
       "authors": [
@@ -11,11 +11,11 @@
       "content_html": "The page you are looking for does not exist or has been moved.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/404/",
+      "id": "https://bankingonquantum.com/404/",
       "language": "en-GB",
       "tags": [],
       "title": "Page Not Found | Banking On Quantum",
-      "url": "http://127.0.0.1:8000/404/"
+      "url": "https://bankingonquantum.com/404/"
     },
     {
       "authors": [
@@ -26,11 +26,11 @@
       "content_html": "Background, credentials, and 19-year engineering history of Sebastien Rousseau in production financial cryptography.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/about/",
+      "id": "https://bankingonquantum.com/about/",
       "language": "en-GB",
       "tags": [],
       "title": "About Sebastien Rousseau & Banking On Quantum",
-      "url": "http://127.0.0.1:8000/about/"
+      "url": "https://bankingonquantum.com/about/"
     },
     {
       "authors": [
@@ -41,11 +41,11 @@
       "content_html": "Accessibility conformance standards for Banking On Quantum, adhering to WCAG 2.2 Level AAA standards.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/accessibility/",
+      "id": "https://bankingonquantum.com/accessibility/",
       "language": "en-GB",
       "tags": [],
       "title": "Accessibility Statement | Banking On Quantum",
-      "url": "http://127.0.0.1:8000/accessibility/"
+      "url": "https://bankingonquantum.com/accessibility/"
     },
     {
       "authors": [
@@ -56,11 +56,11 @@
       "content_html": "End-to-end PQC migration blueprint for core banking ledgers, SWIFT MT/MX rails, hybrid TLS tunnels, and hardware security modules.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/banks/",
+      "id": "https://bankingonquantum.com/banks/",
       "language": "en-GB",
       "tags": [],
       "title": "Banks & Payment Infrastructures: The Quantum Architecture Blueprint",
-      "url": "http://127.0.0.1:8000/banks/"
+      "url": "https://bankingonquantum.com/banks/"
     },
     {
       "authors": [
@@ -71,11 +71,11 @@
       "content_html": "Comprehensive, regulator-by-regulator mapping of post-quantum cryptographic mandates, discovery expectations, and compliance deadlines.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/banks/comply/",
+      "id": "https://bankingonquantum.com/banks/comply/",
       "language": "en-GB",
       "tags": [],
       "title": "Global PQC Regulatory Matrix: G7, US, EU, UK, Singapore & Israel",
-      "url": "http://127.0.0.1:8000/banks/comply/"
+      "url": "https://bankingonquantum.com/banks/comply/"
     },
     {
       "authors": [
@@ -86,11 +86,11 @@
       "content_html": "Honest state of play on quantum computational finance: Monte Carlo acceleration, QAOA portfolio balancing, and HSBC/IBM benchmarks.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/banks/compute/",
+      "id": "https://bankingonquantum.com/banks/compute/",
       "language": "en-GB",
       "tags": [],
       "title": "Quantum Algorithms in Finance: Derivative Pricing, Risk & Optimization",
-      "url": "http://127.0.0.1:8000/banks/compute/"
+      "url": "https://bankingonquantum.com/banks/compute/"
     },
     {
       "authors": [
@@ -101,11 +101,11 @@
       "content_html": "Deep technical guide on executing a post-quantum cryptographic migration across banking networks.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/banks/secure/",
+      "id": "https://bankingonquantum.com/banks/secure/",
       "language": "en-GB",
       "tags": [],
       "title": "PQC Migration: Inventory, CBOM, Hybrid TLS & HSM Architecture",
-      "url": "http://127.0.0.1:8000/banks/secure/"
+      "url": "https://bankingonquantum.com/banks/secure/"
     },
     {
       "authors": [
@@ -116,11 +116,11 @@
       "content_html": "Boardroom-level guidance for Non-Executive Directors, Chief Risk Officers, and Audit Committees on quantum cryptographic exposure.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/boards/",
+      "id": "https://bankingonquantum.com/boards/",
       "language": "en-GB",
       "tags": [],
       "title": "Board & Risk Committee Briefing: Fiduciary Oversight in the Quantum Era",
-      "url": "http://127.0.0.1:8000/boards/"
+      "url": "https://bankingonquantum.com/boards/"
     },
     {
       "authors": [
@@ -131,11 +131,11 @@
       "content_html": "Public bank disclosures and research benchmarks across algorithmic trading, risk simulation, and optical quantum key distribution.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/case-studies/",
+      "id": "https://bankingonquantum.com/case-studies/",
       "language": "en-GB",
       "tags": [],
       "title": "Bank Programmes & Case Studies: Quantum Deployments in Practice",
-      "url": "http://127.0.0.1:8000/case-studies/"
+      "url": "https://bankingonquantum.com/case-studies/"
     },
     {
       "authors": [
@@ -146,11 +146,11 @@
       "content_html": "Verified timeline of global post-quantum cryptographic deadlines, supervisory milestones, and hardware sunsets.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/clock/",
+      "id": "https://bankingonquantum.com/clock/",
       "language": "en-GB",
       "tags": [],
       "title": "The Quantum-Safe Deadline Tracker: Global Regulatory & Technology Clock",
-      "url": "http://127.0.0.1:8000/clock/"
+      "url": "https://bankingonquantum.com/clock/"
     },
     {
       "authors": [
@@ -161,11 +161,11 @@
       "content_html": "Contact the Banking On Quantum team for PQC readiness assessments, keynote speaking, and quantum algorithmic advisory.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/contact/",
+      "id": "https://bankingonquantum.com/contact/",
       "language": "en-GB",
       "tags": [],
       "title": "Get in Touch | Banking On Quantum",
-      "url": "http://127.0.0.1:8000/contact/"
+      "url": "https://bankingonquantum.com/contact/"
     },
     {
       "authors": [
@@ -176,11 +176,11 @@
       "content_html": "Accurate, practitioner-verified answers regarding post-quantum cryptography timelines, regulatory mandates, and financial algorithms.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/faqs/",
+      "id": "https://bankingonquantum.com/faqs/",
       "language": "en-GB",
       "tags": [],
       "title": "Frequently Asked Questions: Quantum-Safe Banking & Regulation",
-      "url": "http://127.0.0.1:8000/faqs/"
+      "url": "https://bankingonquantum.com/faqs/"
     },
     {
       "authors": [
@@ -191,11 +191,11 @@
       "content_html": "How fintechs, payment processors, and scale-ups prepare for Tier-1 bank cryptographic security audits and DORA vendor compliance.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/fintech/",
+      "id": "https://bankingonquantum.com/fintech/",
       "language": "en-GB",
       "tags": [],
       "title": "Fintech & Scale-ups: PQC for Third-Party Bank Due Diligence",
-      "url": "http://127.0.0.1:8000/fintech/"
+      "url": "https://bankingonquantum.com/fintech/"
     },
     {
       "authors": [
@@ -206,11 +206,11 @@
       "content_html": "Learn how Banking On Quantum is built with Static Site Generator (SSG) for high performance and WCAG 2.2 AAA accessibility.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/made-with-ssg/",
+      "id": "https://bankingonquantum.com/made-with-ssg/",
       "language": "en-GB",
       "tags": [],
       "title": "Made with Static Site Generator (SSG) | Banking On Quantum",
-      "url": "http://127.0.0.1:8000/made-with-ssg/"
+      "url": "https://bankingonquantum.com/made-with-ssg/"
     },
     {
       "authors": [
@@ -221,11 +221,11 @@
       "content_html": "Monthly executive newsletter delivering regulator-accurate analysis, migration benchmarks, and cryptographic engineering updates.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/newsletter/",
+      "id": "https://bankingonquantum.com/newsletter/",
       "language": "en-GB",
       "tags": [],
       "title": "The Quantum-Safe Briefing: Monthly Intelligence for Financial Leaders",
-      "url": "http://127.0.0.1:8000/newsletter/"
+      "url": "https://bankingonquantum.com/newsletter/"
     },
     {
       "authors": [
@@ -236,11 +236,11 @@
       "content_html": "Redirecting to Banks & Payment Infrastructures...",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/platform/",
+      "id": "https://bankingonquantum.com/platform/",
       "language": "en-GB",
       "tags": [],
       "title": "Banks & Payment Infrastructures",
-      "url": "http://127.0.0.1:8000/platform/"
+      "url": "https://bankingonquantum.com/platform/"
     },
     {
       "authors": [
@@ -251,11 +251,11 @@
       "content_html": "Redirecting to Technical Advisory...",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/pricing/",
+      "id": "https://bankingonquantum.com/pricing/",
       "language": "en-GB",
       "tags": [],
       "title": "Technical Advisory & Capabilities",
-      "url": "http://127.0.0.1:8000/pricing/"
+      "url": "https://bankingonquantum.com/pricing/"
     },
     {
       "authors": [
@@ -266,11 +266,11 @@
       "content_html": "Privacy policy and data governance practices for Banking On Quantum.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/privacy/",
+      "id": "https://bankingonquantum.com/privacy/",
       "language": "en-GB",
       "tags": [],
       "title": "Privacy Policy | Banking On Quantum",
-      "url": "http://127.0.0.1:8000/privacy/"
+      "url": "https://bankingonquantum.com/privacy/"
     },
     {
       "authors": [
@@ -281,11 +281,11 @@
       "content_html": "Sigstore-signed technical research essays, architectural breakdowns, and supervisory analysis for financial practitioners.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/research/",
+      "id": "https://bankingonquantum.com/research/",
       "language": "en-GB",
       "tags": [],
       "title": "Research & Technical Essays: Quantum-Safe Banking Architecture",
-      "url": "http://127.0.0.1:8000/research/"
+      "url": "https://bankingonquantum.com/research/"
     },
     {
       "authors": [
@@ -296,11 +296,11 @@
       "content_html": "Interactive self-assessment evaluating financial institution quantum readiness across 6 core governance and cryptographic dimensions.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/scorecard/",
+      "id": "https://bankingonquantum.com/scorecard/",
       "language": "en-GB",
       "tags": [],
       "title": "Post-Quantum Banking Resilience Index (PQ-BRI): Interactive Scorecard",
-      "url": "http://127.0.0.1:8000/scorecard/"
+      "url": "https://bankingonquantum.com/scorecard/"
     },
     {
       "authors": [
@@ -311,11 +311,11 @@
       "content_html": "Practitioner-led cryptographic review, CBOM discovery, and post-quantum migration architecture for financial institutions.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/services/",
+      "id": "https://bankingonquantum.com/services/",
       "language": "en-GB",
       "tags": [],
       "title": "Technical Advisory & Cryptographic Engineering Capabilities",
-      "url": "http://127.0.0.1:8000/services/"
+      "url": "https://bankingonquantum.com/services/"
     },
     {
       "authors": [
@@ -326,11 +326,11 @@
       "content_html": "Redirecting to Banks & Payment Infrastructures...",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/solutions/",
+      "id": "https://bankingonquantum.com/solutions/",
       "language": "en-GB",
       "tags": [],
       "title": "Banks & Payment Infrastructures",
-      "url": "http://127.0.0.1:8000/solutions/"
+      "url": "https://bankingonquantum.com/solutions/"
     },
     {
       "authors": [
@@ -341,11 +341,11 @@
       "content_html": "Terms of service and usage conditions for Banking On Quantum.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/terms/",
+      "id": "https://bankingonquantum.com/terms/",
       "language": "en-GB",
       "tags": [],
       "title": "Terms of Use | Banking On Quantum",
-      "url": "http://127.0.0.1:8000/terms/"
+      "url": "https://bankingonquantum.com/terms/"
     },
     {
       "authors": [
@@ -356,11 +356,11 @@
       "content_html": "Thank you for reaching out to Banking On Quantum.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/thanks/",
+      "id": "https://bankingonquantum.com/thanks/",
       "language": "en-GB",
       "tags": [],
       "title": "Thank You | Banking On Quantum",
-      "url": "http://127.0.0.1:8000/thanks/"
+      "url": "https://bankingonquantum.com/thanks/"
     },
     {
       "authors": [
@@ -371,11 +371,11 @@
       "content_html": "Production-grade, zero-allocation Rust libraries for post-quantum key encapsulation, secure password hashing, and financial messaging.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/toolkit/",
+      "id": "https://bankingonquantum.com/toolkit/",
       "language": "en-GB",
       "tags": [],
       "title": "Open Source Engineering Toolkit: KyberLib, hsh & Cryptographic Utilities",
-      "url": "http://127.0.0.1:8000/toolkit/"
+      "url": "https://bankingonquantum.com/toolkit/"
     },
     {
       "authors": [
@@ -386,11 +386,11 @@
       "content_html": "Security commitments, Sigstore provenance signatures, zero external analytics, and vendor neutrality standards.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/trust/",
+      "id": "https://bankingonquantum.com/trust/",
       "language": "en-GB",
       "tags": [],
       "title": "Security Posture, Cryptographic Trust & Provenance",
-      "url": "http://127.0.0.1:8000/trust/"
+      "url": "https://bankingonquantum.com/trust/"
     },
     {
       "authors": [
@@ -401,11 +401,11 @@
       "content_html": "Vendor-neutral analysis of commercial post-quantum software vendors, orchestration platforms, and hardware providers.",
       "date_modified": "",
       "date_published": "",
-      "id": "http://127.0.0.1:8000/vendors/",
+      "id": "https://bankingonquantum.com/vendors/",
       "language": "en-GB",
       "tags": [],
       "title": "Independent Vendor Landscape: Discovery, PQC Libraries, HSMs & PKI",
-      "url": "http://127.0.0.1:8000/vendors/"
+      "url": "https://bankingonquantum.com/vendors/"
     }
   ],
   "language": "en-GB",

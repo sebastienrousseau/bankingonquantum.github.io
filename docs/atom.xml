@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>MySsgSite</title>
-  <link href="http://127.0.0.1:8000/atom.xml" rel="self" type="application/atom+xml"/>
-  <link href="http://127.0.0.1:8000"/>
-  <id>http://127.0.0.1:8000</id>
+  <link href="https://bankingonquantum.com/atom.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://bankingonquantum.com"/>
+  <id>https://bankingonquantum.com</id>
   <updated></updated>
   <entry>
     <title>Page Not Found | Banking On Quantum</title>
-    <link href="http://127.0.0.1:8000/404/"/>
-    <id>http://127.0.0.1:8000/404/</id>
+    <link href="https://bankingonquantum.com/404/"/>
+    <id>https://bankingonquantum.com/404/</id>
     <updated></updated>
     <published></published>
     <summary>The page you are looking for does not exist or has been moved.</summary>
@@ -16,8 +16,8 @@
   </entry>
   <entry>
     <title>About Sebastien Rousseau &amp; Banking On Quantum</title>
-    <link href="http://127.0.0.1:8000/about/"/>
-    <id>http://127.0.0.1:8000/about/</id>
+    <link href="https://bankingonquantum.com/about/"/>
+    <id>https://bankingonquantum.com/about/</id>
     <updated></updated>
     <published></published>
     <summary>Background, credentials, and 19-year engineering history of Sebastien Rousseau in production financial cryptography.</summary>
@@ -25,8 +25,8 @@
   </entry>
   <entry>
     <title>Accessibility Statement | Banking On Quantum</title>
-    <link href="http://127.0.0.1:8000/accessibility/"/>
-    <id>http://127.0.0.1:8000/accessibility/</id>
+    <link href="https://bankingonquantum.com/accessibility/"/>
+    <id>https://bankingonquantum.com/accessibility/</id>
     <updated></updated>
     <published></published>
     <summary>Accessibility conformance standards for Banking On Quantum, adhering to WCAG 2.2 Level AAA standards.</summary>
@@ -34,8 +34,8 @@
   </entry>
   <entry>
     <title>Banks &amp; Payment Infrastructures: The Quantum Architecture Blueprint</title>
-    <link href="http://127.0.0.1:8000/banks/"/>
-    <id>http://127.0.0.1:8000/banks/</id>
+    <link href="https://bankingonquantum.com/banks/"/>
+    <id>https://bankingonquantum.com/banks/</id>
     <updated></updated>
     <published></published>
     <summary>End-to-end PQC migration blueprint for core banking ledgers, SWIFT MT/MX rails, hybrid TLS tunnels, and hardware security modules.</summary>
@@ -43,8 +43,8 @@
   </entry>
   <entry>
     <title>Global PQC Regulatory Matrix: G7, US, EU, UK, Singapore &amp; Israel</title>
-    <link href="http://127.0.0.1:8000/banks/comply/"/>
-    <id>http://127.0.0.1:8000/banks/comply/</id>
+    <link href="https://bankingonquantum.com/banks/comply/"/>
+    <id>https://bankingonquantum.com/banks/comply/</id>
     <updated></updated>
     <published></published>
     <summary>Comprehensive, regulator-by-regulator mapping of post-quantum cryptographic mandates, discovery expectations, and compliance deadlines.</summary>
@@ -52,8 +52,8 @@
   </entry>
   <entry>
     <title>Quantum Algorithms in Finance: Derivative Pricing, Risk &amp; Optimization</title>
-    <link href="http://127.0.0.1:8000/banks/compute/"/>
-    <id>http://127.0.0.1:8000/banks/compute/</id>
+    <link href="https://bankingonquantum.com/banks/compute/"/>
+    <id>https://bankingonquantum.com/banks/compute/</id>
     <updated></updated>
     <published></published>
     <summary>Honest state of play on quantum computational finance: Monte Carlo acceleration, QAOA portfolio balancing, and HSBC/IBM benchmarks.</summary>
@@ -61,8 +61,8 @@
   </entry>
   <entry>
     <title>PQC Migration: Inventory, CBOM, Hybrid TLS &amp; HSM Architecture</title>
-    <link href="http://127.0.0.1:8000/banks/secure/"/>
-    <id>http://127.0.0.1:8000/banks/secure/</id>
+    <link href="https://bankingonquantum.com/banks/secure/"/>
+    <id>https://bankingonquantum.com/banks/secure/</id>
     <updated></updated>
     <published></published>
     <summary>Deep technical guide on executing a post-quantum cryptographic migration across banking networks.</summary>
@@ -70,8 +70,8 @@
   </entry>
   <entry>
     <title>Board &amp; Risk Committee Briefing: Fiduciary Oversight in the Quantum Era</title>
-    <link href="http://127.0.0.1:8000/boards/"/>
-    <id>http://127.0.0.1:8000/boards/</id>
+    <link href="https://bankingonquantum.com/boards/"/>
+    <id>https://bankingonquantum.com/boards/</id>
     <updated></updated>
     <published></published>
     <summary>Boardroom-level guidance for Non-Executive Directors, Chief Risk Officers, and Audit Committees on quantum cryptographic exposure.</summary>
@@ -79,8 +79,8 @@
   </entry>
   <entry>
     <title>Bank Programmes &amp; Case Studies: Quantum Deployments in Practice</title>
-    <link href="http://127.0.0.1:8000/case-studies/"/>
-    <id>http://127.0.0.1:8000/case-studies/</id>
+    <link href="https://bankingonquantum.com/case-studies/"/>
+    <id>https://bankingonquantum.com/case-studies/</id>
     <updated></updated>
     <published></published>
     <summary>Public bank disclosures and research benchmarks across algorithmic trading, risk simulation, and optical quantum key distribution.</summary>
@@ -88,8 +88,8 @@
   </entry>
   <entry>
     <title>The Quantum-Safe Deadline Tracker: Global Regulatory &amp; Technology Clock</title>
-    <link href="http://127.0.0.1:8000/clock/"/>
-    <id>http://127.0.0.1:8000/clock/</id>
+    <link href="https://bankingonquantum.com/clock/"/>
+    <id>https://bankingonquantum.com/clock/</id>
     <updated></updated>
     <published></published>
     <summary>Verified timeline of global post-quantum cryptographic deadlines, supervisory milestones, and hardware sunsets.</summary>
@@ -97,8 +97,8 @@
   </entry>
   <entry>
     <title>Get in Touch | Banking On Quantum</title>
-    <link href="http://127.0.0.1:8000/contact/"/>
-    <id>http://127.0.0.1:8000/contact/</id>
+    <link href="https://bankingonquantum.com/contact/"/>
+    <id>https://bankingonquantum.com/contact/</id>
     <updated></updated>
     <published></published>
     <summary>Contact the Banking On Quantum team for PQC readiness assessments, keynote speaking, and quantum algorithmic advisory.</summary>
@@ -106,8 +106,8 @@
   </entry>
   <entry>
     <title>Frequently Asked Questions: Quantum-Safe Banking &amp; Regulation</title>
-    <link href="http://127.0.0.1:8000/faqs/"/>
-    <id>http://127.0.0.1:8000/faqs/</id>
+    <link href="https://bankingonquantum.com/faqs/"/>
+    <id>https://bankingonquantum.com/faqs/</id>
     <updated></updated>
     <published></published>
     <summary>Accurate, practitioner-verified answers regarding post-quantum cryptography timelines, regulatory mandates, and financial algorithms.</summary>
@@ -115,8 +115,8 @@
   </entry>
   <entry>
     <title>Fintech &amp; Scale-ups: PQC for Third-Party Bank Due Diligence</title>
-    <link href="http://127.0.0.1:8000/fintech/"/>
-    <id>http://127.0.0.1:8000/fintech/</id>
+    <link href="https://bankingonquantum.com/fintech/"/>
+    <id>https://bankingonquantum.com/fintech/</id>
     <updated></updated>
     <published></published>
     <summary>How fintechs, payment processors, and scale-ups prepare for Tier-1 bank cryptographic security audits and DORA vendor compliance.</summary>
@@ -124,8 +124,8 @@
   </entry>
   <entry>
     <title>Made with Static Site Generator (SSG) | Banking On Quantum</title>
-    <link href="http://127.0.0.1:8000/made-with-ssg/"/>
-    <id>http://127.0.0.1:8000/made-with-ssg/</id>
+    <link href="https://bankingonquantum.com/made-with-ssg/"/>
+    <id>https://bankingonquantum.com/made-with-ssg/</id>
     <updated></updated>
     <published></published>
     <summary>Learn how Banking On Quantum is built with Static Site Generator (SSG) for high performance and WCAG 2.2 AAA accessibility.</summary>
@@ -133,8 +133,8 @@
   </entry>
   <entry>
     <title>The Quantum-Safe Briefing: Monthly Intelligence for Financial Leaders</title>
-    <link href="http://127.0.0.1:8000/newsletter/"/>
-    <id>http://127.0.0.1:8000/newsletter/</id>
+    <link href="https://bankingonquantum.com/newsletter/"/>
+    <id>https://bankingonquantum.com/newsletter/</id>
     <updated></updated>
     <published></published>
     <summary>Monthly executive newsletter delivering regulator-accurate analysis, migration benchmarks, and cryptographic engineering updates.</summary>
@@ -142,8 +142,8 @@
   </entry>
   <entry>
     <title>Banks &amp; Payment Infrastructures</title>
-    <link href="http://127.0.0.1:8000/platform/"/>
-    <id>http://127.0.0.1:8000/platform/</id>
+    <link href="https://bankingonquantum.com/platform/"/>
+    <id>https://bankingonquantum.com/platform/</id>
     <updated></updated>
     <published></published>
     <summary>Redirecting to Banks &amp; Payment Infrastructures...</summary>
@@ -151,8 +151,8 @@
   </entry>
   <entry>
     <title>Technical Advisory &amp; Capabilities</title>
-    <link href="http://127.0.0.1:8000/pricing/"/>
-    <id>http://127.0.0.1:8000/pricing/</id>
+    <link href="https://bankingonquantum.com/pricing/"/>
+    <id>https://bankingonquantum.com/pricing/</id>
     <updated></updated>
     <published></published>
     <summary>Redirecting to Technical Advisory...</summary>
@@ -160,8 +160,8 @@
   </entry>
   <entry>
     <title>Privacy Policy | Banking On Quantum</title>
-    <link href="http://127.0.0.1:8000/privacy/"/>
-    <id>http://127.0.0.1:8000/privacy/</id>
+    <link href="https://bankingonquantum.com/privacy/"/>
+    <id>https://bankingonquantum.com/privacy/</id>
     <updated></updated>
     <published></published>
     <summary>Privacy policy and data governance practices for Banking On Quantum.</summary>
@@ -169,8 +169,8 @@
   </entry>
   <entry>
     <title>Research &amp; Technical Essays: Quantum-Safe Banking Architecture</title>
-    <link href="http://127.0.0.1:8000/research/"/>
-    <id>http://127.0.0.1:8000/research/</id>
+    <link href="https://bankingonquantum.com/research/"/>
+    <id>https://bankingonquantum.com/research/</id>
     <updated></updated>
     <published></published>
     <summary>Sigstore-signed technical research essays, architectural breakdowns, and supervisory analysis for financial practitioners.</summary>
@@ -178,8 +178,8 @@
   </entry>
   <entry>
     <title>Post-Quantum Banking Resilience Index (PQ-BRI): Interactive Scorecard</title>
-    <link href="http://127.0.0.1:8000/scorecard/"/>
-    <id>http://127.0.0.1:8000/scorecard/</id>
+    <link href="https://bankingonquantum.com/scorecard/"/>
+    <id>https://bankingonquantum.com/scorecard/</id>
     <updated></updated>
     <published></published>
     <summary>Interactive self-assessment evaluating financial institution quantum readiness across 6 core governance and cryptographic dimensions.</summary>
@@ -187,8 +187,8 @@
   </entry>
   <entry>
     <title>Technical Advisory &amp; Cryptographic Engineering Capabilities</title>
-    <link href="http://127.0.0.1:8000/services/"/>
-    <id>http://127.0.0.1:8000/services/</id>
+    <link href="https://bankingonquantum.com/services/"/>
+    <id>https://bankingonquantum.com/services/</id>
     <updated></updated>
     <published></published>
     <summary>Practitioner-led cryptographic review, CBOM discovery, and post-quantum migration architecture for financial institutions.</summary>
@@ -196,8 +196,8 @@
   </entry>
   <entry>
     <title>Banks &amp; Payment Infrastructures</title>
-    <link href="http://127.0.0.1:8000/solutions/"/>
-    <id>http://127.0.0.1:8000/solutions/</id>
+    <link href="https://bankingonquantum.com/solutions/"/>
+    <id>https://bankingonquantum.com/solutions/</id>
     <updated></updated>
     <published></published>
     <summary>Redirecting to Banks &amp; Payment Infrastructures...</summary>
@@ -205,8 +205,8 @@
   </entry>
   <entry>
     <title>Terms of Use | Banking On Quantum</title>
-    <link href="http://127.0.0.1:8000/terms/"/>
-    <id>http://127.0.0.1:8000/terms/</id>
+    <link href="https://bankingonquantum.com/terms/"/>
+    <id>https://bankingonquantum.com/terms/</id>
     <updated></updated>
     <published></published>
     <summary>Terms of service and usage conditions for Banking On Quantum.</summary>
@@ -214,8 +214,8 @@
   </entry>
   <entry>
     <title>Thank You | Banking On Quantum</title>
-    <link href="http://127.0.0.1:8000/thanks/"/>
-    <id>http://127.0.0.1:8000/thanks/</id>
+    <link href="https://bankingonquantum.com/thanks/"/>
+    <id>https://bankingonquantum.com/thanks/</id>
     <updated></updated>
     <published></published>
     <summary>Thank you for reaching out to Banking On Quantum.</summary>
@@ -223,8 +223,8 @@
   </entry>
   <entry>
     <title>Open Source Engineering Toolkit: KyberLib, hsh &amp; Cryptographic Utilities</title>
-    <link href="http://127.0.0.1:8000/toolkit/"/>
-    <id>http://127.0.0.1:8000/toolkit/</id>
+    <link href="https://bankingonquantum.com/toolkit/"/>
+    <id>https://bankingonquantum.com/toolkit/</id>
     <updated></updated>
     <published></published>
     <summary>Production-grade, zero-allocation Rust libraries for post-quantum key encapsulation, secure password hashing, and financial messaging.</summary>
@@ -232,8 +232,8 @@
   </entry>
   <entry>
     <title>Security Posture, Cryptographic Trust &amp; Provenance</title>
-    <link href="http://127.0.0.1:8000/trust/"/>
-    <id>http://127.0.0.1:8000/trust/</id>
+    <link href="https://bankingonquantum.com/trust/"/>
+    <id>https://bankingonquantum.com/trust/</id>
     <updated></updated>
     <published></published>
     <summary>Security commitments, Sigstore provenance signatures, zero external analytics, and vendor neutrality standards.</summary>
@@ -241,8 +241,8 @@
   </entry>
   <entry>
     <title>Independent Vendor Landscape: Discovery, PQC Libraries, HSMs &amp; PKI</title>
-    <link href="http://127.0.0.1:8000/vendors/"/>
-    <id>http://127.0.0.1:8000/vendors/</id>
+    <link href="https://bankingonquantum.com/vendors/"/>
+    <id>https://bankingonquantum.com/vendors/</id>
     <updated></updated>
     <published></published>
     <summary>Vendor-neutral analysis of commercial post-quantum software vendors, orchestration platforms, and hardware providers.</summary>

@@ -3,20 +3,20 @@
 
 ## Core Documentation & Resources
 - Homepage: https://bankingonquantum.com/
-- Banks & Infrastructure: https://bankingonquantum.com/banks/index.html
-- PQC Architecture & CBOM: https://bankingonquantum.com/banks/secure/index.html
-- Quantum Algorithms & Trading: https://bankingonquantum.com/banks/compute/index.html
-- Regulatory Matrix: https://bankingonquantum.com/banks/comply/index.html
-- Fintech Due Diligence: https://bankingonquantum.com/fintech/index.html
-- Board & Risk Committees: https://bankingonquantum.com/boards/index.html
-- Deadline Tracker (HTML): https://bankingonquantum.com/clock/index.html
+- Banks & Infrastructure: https://bankingonquantum.com/banks/
+- PQC Architecture & CBOM: https://bankingonquantum.com/banks/secure/
+- Quantum Algorithms & Trading: https://bankingonquantum.com/banks/compute/
+- Regulatory Matrix: https://bankingonquantum.com/banks/comply/
+- Fintech Due Diligence: https://bankingonquantum.com/fintech/
+- Board & Risk Committees: https://bankingonquantum.com/boards/
+- Deadline Tracker (HTML): https://bankingonquantum.com/clock/
 - Deadline Tracker (JSON): https://bankingonquantum.com/api/clock.json
-- Resilience Index Scorecard: https://bankingonquantum.com/scorecard/index.html
-- Signed Research Papers: https://bankingonquantum.com/research/index.html
-- Open Source Toolkit (KyberLib, hsh): https://bankingonquantum.com/toolkit/index.html
-- Vendor Landscape Map: https://bankingonquantum.com/vendors/index.html
-- Case Studies (HSBC, JPMorgan, BIS): https://bankingonquantum.com/case-studies/index.html
-- Technical Advisory: https://bankingonquantum.com/services/index.html
-- Security Posture & Trust: https://bankingonquantum.com/trust/index.html
-- About Sebastien Rousseau: https://bankingonquantum.com/about/index.html
-- The Quantum-Safe Briefing: https://bankingonquantum.com/newsletter/index.html
+- Resilience Index Scorecard: https://bankingonquantum.com/scorecard/
+- Signed Research Papers: https://bankingonquantum.com/research/
+- Open Source Toolkit (KyberLib, hsh): https://bankingonquantum.com/toolkit/
+- Vendor Landscape Map: https://bankingonquantum.com/vendors/
+- Case Studies (HSBC, JPMorgan, BIS): https://bankingonquantum.com/case-studies/
+- Technical Advisory: https://bankingonquantum.com/services/
+- Security Posture & Trust: https://bankingonquantum.com/trust/
+- About Sebastien Rousseau: https://bankingonquantum.com/about/
+- The Quantum-Safe Briefing: https://bankingonquantum.com/newsletter/
