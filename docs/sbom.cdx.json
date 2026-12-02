@@ -39,7 +39,7 @@
       "name": "static-site",
       "type": "application"
     },
-    "timestamp": "2026-12-02T22:33:35Z",
+    "timestamp": "2026-12-02T23:18:21Z",
     "tools": [
       {
         "name": "ssg",
@@ -48,7 +48,7 @@
       }
     ]
   },
-  "serialNumber": "urn:uuid:a9b0677d-ce9e-872e-a851-88257c4f07bd",
+  "serialNumber": "urn:uuid:0aef3cf9-9d53-87a8-8ed7-aecc09e8255e",
   "specVersion": "1.5",
   "version": 1
 }

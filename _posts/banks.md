@@ -43,6 +43,31 @@ Global banking systems operate on multi-tiered cryptographic layers that have re
 </div>
 </div>
 
+## The Three Pillars
+
+<div class="bento-grid">
+<div class="bento-card bento-col-4">
+<div class="bento-tag">Secure</div>
+<h3 class="bento-title">PQC Migration: Inventory, CBOM, Hybrid TLS &amp; HSMs</h3>
+<p class="bento-desc">The six-stage migration lifecycle: CBOM discovery, risk scoring, hybrid TLS 1.3 with ML-KEM-768, HSM upgrades and ML-DSA signatures for ISO 20022.</p>
+<a href="/banks/secure/index.html" class="author-link">Read the Secure pillar →</a>
+</div>
+
+<div class="bento-card bento-col-4">
+<div class="bento-tag">Comply</div>
+<h3 class="bento-title">Global Regulatory Matrix</h3>
+<p class="bento-desc">Regulator-by-regulator post-quantum mandates, discovery expectations and compliance deadlines for banks and payment utilities.</p>
+<a href="/banks/comply/index.html" class="author-link">Read the Comply pillar →</a>
+</div>
+
+<div class="bento-card bento-col-4">
+<div class="bento-tag">Compute</div>
+<h3 class="bento-title">Quantum Algorithms in Finance</h3>
+<p class="bento-desc">The honest state of play on quantum pricing, risk and optimisation: Monte Carlo acceleration, QAOA and published bank benchmarks.</p>
+<a href="/banks/compute/index.html" class="author-link">Read the Compute pillar →</a>
+</div>
+</div>
+
 ## Key Architectural Domains
 
 ### 1. Payment Rails & ISO 20022 Messaging
