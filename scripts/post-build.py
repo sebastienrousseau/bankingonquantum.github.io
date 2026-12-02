@@ -1,4 +1,8 @@
-import os, glob, re, json, shutil
+import os
+import glob
+import re
+import json
+import shutil
 
 OUTPUT_DIR = "public"
 DOCS_DIR = "docs"
@@ -47,6 +51,10 @@ LLMS_PAGES = [
 ]
 
 NOT_FOUND_DIR = "404"
+# Date every page carries in its front matter; the sitemap uses it as lastmod
+# and the feeds as the publication date the generator leaves empty.
+SITE_DATE = "2026-09-01"
+SITE_DATE_RFC822 = "Tue, 01 Sep 2026 00:00:00 GMT"
 # Pages kept out of search: the 404 page, the form thank-you page and the
 # old URLs that Cloudflare 301-redirects (platform, solutions, pricing).
 NOINDEX_DIRS = (NOT_FOUND_DIR, "thanks", "platform", "solutions", "pricing")
@@ -54,6 +62,9 @@ NOINDEX_DIRS = (NOT_FOUND_DIR, "thanks", "platform", "solutions", "pricing")
 # jsdelivr and Formspree hosts the pages use (the zone sets security headers),
 # and the site has no news articles for a Google News sitemap.
 DROPPED_OUTPUTS = ("_headers", "news-sitemap.xml")
+# Kept at the root only: the copies in each page directory are an empty
+# urlset and a one-item feed that nothing links to.
+ROOT_ONLY_OUTPUTS = ("sitemap.xml", "rss.xml")
 SECURITY_TXT = """Canonical: https://bankingonquantum.com/.well-known/security.txt
 Contact: mailto:sebastian.rousseau@gmail.com
 Expires: 2027-10-30T23:59:59Z
@@ -62,6 +73,11 @@ Preferred-Languages: en
 """
 ROBOTS_META = re.compile(r'<meta name="robots" content="[^"]*">')
 CANONICAL = re.compile(r'<link rel="canonical" href="([^"]+)">')
+BARE_AMPERSAND = re.compile(r"&(?!(?:[a-zA-Z]+|#\d+|#x[0-9a-fA-F]+);)")
+PAGE_URL_TAGS = re.compile(
+    r'<link rel="(?:canonical|alternate)" href="[^"]*"(?: hreflang="[^"]*")? ?/?>'
+    r'|<meta property="og:url" content="[^"]*">'
+)
 INDEX_HREF = re.compile(r'href="((?:' + re.escape(BASE_URL) + r')?/(?:[^"#?]*/)?)index\.html')
 
 
@@ -94,7 +110,7 @@ def write_sitemap():
             rel_path = os.path.relpath(os.path.join(root, f), OUTPUT_DIR)
             if f == "index.html" and rel_path.split(os.sep)[0] not in NOINDEX_DIRS:
                 pages.add(page_url(rel_path))
-    entry = "  <url>\n    <loc>{}</loc>\n    <lastmod>2026-09-01</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>\n"
+    entry = "  <url>\n    <loc>{}</loc>\n    <lastmod>" + SITE_DATE + "</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>\n"
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     xml += "".join(entry.format(p) for p in sorted(pages)) + "</urlset>\n"
     write_each("sitemap.xml", xml)
@@ -175,19 +191,76 @@ def mark_noindex(base_path):
             continue
         with open(page, "r", encoding="utf-8") as f:
             content = ROBOTS_META.sub('<meta name="robots" content="noindex, follow">', f.read())
-        targets = [page] + ([os.path.join(base_path, "404.html")] if name == NOT_FOUND_DIR else [])
-        for target in targets:
-            with open(target, "w", encoding="utf-8") as f:
-                f.write(content)
+        if name == NOT_FOUND_DIR:
+            # Served for any missing URL: it names no URL of its own.
+            content = PAGE_URL_TAGS.sub("", content)
+            page = os.path.join(base_path, "404.html")
+        with open(page, "w", encoding="utf-8") as f:
+            f.write(content)
+
+
+def _is_noindex(url):
+    path = url[len(BASE_URL):].strip("/") if url.startswith(BASE_URL) else ""
+    return path.split("/")[0] in NOINDEX_DIRS if path else False
+
+
+def _prune_xml_feed(text, item_tag, link_re):
+    """Drop feed items for NOINDEX_DIRS pages and fill the empty dates."""
+    def keep(match):
+        link = re.search(link_re, match.group(0))
+        return "" if link and _is_noindex(link.group(1)) else match.group(0)
+    text = re.sub(rf"\s*<{item_tag}>.*?</{item_tag}>", keep, text, flags=re.DOTALL)
+    # The generator leaves a bare "&" in titles, which no XML parser accepts.
+    text = BARE_AMPERSAND.sub("&amp;", text)
+    text = text.replace("<pubDate></pubDate>", f"<pubDate>{SITE_DATE_RFC822}</pubDate>")
+    for tag in ("updated", "published"):
+        text = text.replace(f"<{tag}></{tag}>", f"<{tag}>{SITE_DATE}T00:00:00Z</{tag}>")
+    return text
+
+
+def _prune_json_feed(text):
+    feed = json.loads(text)
+    feed["items"] = [i for i in feed.get("items", []) if not _is_noindex(i.get("url", ""))]
+    for item in feed["items"]:
+        for key in ("date_published", "date_modified"):
+            if not item.get(key):
+                item[key] = f"{SITE_DATE}T00:00:00Z"
+    return json.dumps(feed, indent=2, ensure_ascii=False) + "\n"
+
+
+def prune_feeds(base_path):
+    """Feeds list every page with empty dates; keep indexable pages, dated."""
+    rewriters = {
+        "rss.xml": lambda t: _prune_xml_feed(t, "item", r"<link>([^<]+)</link>"),
+        "atom.xml": lambda t: _prune_xml_feed(t, "entry", r'<link href="([^"]+)"'),
+        "feed.json": _prune_json_feed,
+    }
+    for name, rewrite in rewriters.items():
+        path = os.path.join(base_path, name)
+        if os.path.exists(path):
+            with open(path, "r", encoding="utf-8") as f:
+                text = rewrite(f.read())
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(text)
+
+
+def drop_not_found_dir(base_path):
+    """Serve the 404 page only as the root 404.html, so /404/ is a real 404
+    rather than a 200 page Google reports as a soft 404."""
+    directory = os.path.join(base_path, NOT_FOUND_DIR)
+    if os.path.exists(os.path.join(base_path, "404.html")) and os.path.isdir(directory):
+        shutil.rmtree(directory)
 
 
 def drop_outputs(base_path):
-    """Remove DROPPED_OUTPUTS wherever the generator wrote them (it puts a
-    news-sitemap.xml in every page directory as well as at the root)."""
+    """Remove DROPPED_OUTPUTS wherever the generator wrote them, and the
+    per-directory copies of ROOT_ONLY_OUTPUTS (it writes all of them into
+    every page directory as well as at the root)."""
     for root, _dirs, files in os.walk(base_path):
-        for name in DROPPED_OUTPUTS:
-            if name in files:
-                os.remove(os.path.join(root, name))
+        nested = os.path.abspath(root) != os.path.abspath(base_path)
+        names = DROPPED_OUTPUTS + (ROOT_ONLY_OUTPUTS if nested else ())
+        for name in set(names) & set(files):
+            os.remove(os.path.join(root, name))
 
 
 def fix_output(base_path):
@@ -197,6 +270,8 @@ def fix_output(base_path):
         fix_html(html_file)
     fix_feeds(base_path)
     mark_noindex(base_path)
+    prune_feeds(base_path)
+    drop_not_found_dir(base_path)
     drop_outputs(base_path)
 
 
