@@ -68,7 +68,7 @@ DROPPED_OUTPUTS = ("_headers", "news-sitemap.xml")
 # urlset and a one-item feed that nothing links to.
 ROOT_ONLY_OUTPUTS = ("sitemap.xml", "rss.xml")
 SECURITY_TXT = """Canonical: https://bankingonquantum.com/.well-known/security.txt
-Contact: mailto:sebastian.rousseau@gmail.com
+Contact: https://github.com/sebastienrousseau/bankingonquantum.github.io/security/advisories/new
 Expires: 2027-10-30T23:59:59Z
 Policy: https://sebastienrousseau.com/about/#security
 Preferred-Languages: en
