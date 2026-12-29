@@ -3,7 +3,7 @@
 // assets). The top level deploys a preview to workers.dev only; the
 // production environment also takes over bankingonquantum.com.
 {
-  "name": "bankingonquantum-preview",
+  "name": "bankingonquantum-site-preview",
   "compatibility_date": "2026-12-01",
   "main": "worker/notFound.js",
   "assets": {
@@ -18,7 +18,7 @@
   "preview_urls": false,
   "env": {
     "production": {
-      "name": "bankingonquantum",
+      "name": "bankingonquantum-site",
       "workers_dev": false,
       "routes": [
         { "pattern": "bankingonquantum.com/*", "zone_name": "bankingonquantum.com" }

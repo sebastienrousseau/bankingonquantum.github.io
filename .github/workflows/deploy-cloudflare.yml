@@ -62,7 +62,7 @@ jobs:
         if: github.ref != 'refs/heads/main'
         run: >-
           python3 scripts/indexnow.py --check
-          https://bankingonquantum-preview.team-rousseau-account.workers.dev
+          https://bankingonquantum-site-preview.team-rousseau-account.workers.dev
           docs https://bankingonquantum.com
 
       - name: Deploy production
